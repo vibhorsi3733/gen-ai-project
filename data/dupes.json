@@ -36,13 +36,6 @@
  },
  {
   "reason": "key",
-  "title": "Audio techstack: Automotive Android and QNX developer",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Audio techstack: Automotive Android and QNX developer"
- },
- {
-  "reason": "key",
   "title": "BGSW_2026_Sr.SAP_EWM-MFS_Consultant",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -299,6 +292,13 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Senior Engineer_eAxle lab Technician"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Hardware Design Engineer – Braking Systems",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Hardware Design Engineer – Braking Systems"
  },
  {
   "reason": "key",
@@ -659,10 +659,10 @@
  },
  {
   "reason": "key",
-  "title": "Research Analyst",
+  "title": "Senior Research Analyst",
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
-  "dup_of": "Research Analyst"
+  "dup_of": "Senior Research Analyst"
  },
  {
   "reason": "key",
@@ -911,6 +911,20 @@
  },
  {
   "reason": "key",
+  "title": "Senior Quality Assurance Engineer -Salesforce + CPQ ",
+  "company": "Pure Storage",
+  "source": "Greenhouse",
+  "dup_of": "Senior Quality Assurance Engineer -Salesforce + CPQ"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Quality Assurance Engineer -Salesforce + CPQ ",
+  "company": "Pure Storage",
+  "source": "Greenhouse",
+  "dup_of": "Senior Quality Assurance Engineer -Salesforce + CPQ"
+ },
+ {
+  "reason": "key",
   "title": "Senior Security Operations Engineer",
   "company": "Pure Storage",
   "source": "Greenhouse",
@@ -1006,6 +1020,13 @@
   "company": "ServiceNow",
   "source": "SmartRecruiters",
   "dup_of": "Staff Software Engineer"
+ },
+ {
+  "reason": "key",
+  "title": "Legal Entity Controller",
+  "company": "Stripe",
+  "source": "Greenhouse",
+  "dup_of": "Legal Entity Controller"
  },
  {
   "reason": "key",
@@ -1275,20 +1296,6 @@
  },
  {
   "reason": "key",
-  "title": "Growth Manager I",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Growth Manager I"
- },
- {
-  "reason": "key",
-  "title": "Growth Manager I",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Growth Manager I"
- },
- {
-  "reason": "key",
   "title": "Growth Manager II",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1485,6 +1492,13 @@
  },
  {
   "reason": "key",
+  "title": "Senior Executive - RBP",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Executive - RBP"
+ },
+ {
+  "reason": "key",
   "title": "Tele - Sales",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1524,6 +1538,13 @@
   "company": "Zscaler",
   "source": "Greenhouse",
   "dup_of": "Principal Software Development Engineer - Rust"
+ },
+ {
+  "reason": "key",
+  "title": "Professional Services Consultant",
+  "company": "Zscaler",
+  "source": "Greenhouse",
+  "dup_of": "Professional Services Consultant"
  },
  {
   "reason": "key",
