@@ -141,6 +141,13 @@
  },
  {
   "reason": "key",
+  "title": "Hardware Architect",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Hardware Architect"
+ },
+ {
+  "reason": "key",
   "title": "HiL Test Engineer",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -215,13 +222,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "SAP S4HANA Data Migration – Manager"
- },
- {
-  "reason": "key",
-  "title": "Senior Android Developer_ECT",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Android Developer_ECT"
  },
  {
   "reason": "key",
@@ -533,20 +533,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior Staff Software Engineer",
-  "company": "Druva",
-  "source": "Greenhouse",
-  "dup_of": "Senior Staff Software Engineer"
- },
- {
-  "reason": "key",
-  "title": "Senior Staff Software Engineer",
-  "company": "Druva",
-  "source": "Greenhouse",
-  "dup_of": "Senior Staff Software Engineer"
- },
- {
-  "reason": "key",
   "title": "Analytics Consultant",
   "company": "Experian",
   "source": "SmartRecruiters",
@@ -645,10 +631,10 @@
  },
  {
   "reason": "key",
-  "title": "Software Engineer 3",
+  "title": "Staff Engineer",
   "company": "MongoDB",
   "source": "Greenhouse",
-  "dup_of": "Software Engineer 3"
+  "dup_of": "Staff Engineer"
  },
  {
   "reason": "key",
@@ -659,10 +645,24 @@
  },
  {
   "reason": "key",
+  "title": "Research Analyst",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Research Analyst"
+ },
+ {
+  "reason": "key",
   "title": "Senior Research Analyst",
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
   "dup_of": "Senior Research Analyst"
+ },
+ {
+  "reason": "key",
+  "title": "Software Engineer",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Software Engineer"
  },
  {
   "reason": "key",
@@ -684,6 +684,13 @@
   "company": "Okta",
   "source": "Greenhouse",
   "dup_of": "Manager, Engineering"
+ },
+ {
+  "reason": "key",
+  "title": "Manager, Site Reliability Engineer",
+  "company": "Okta",
+  "source": "Greenhouse",
+  "dup_of": "Manager, Site Reliability Engineer"
  },
  {
   "reason": "key",
@@ -736,24 +743,10 @@
  },
  {
   "reason": "key",
-  "title": "Senior Software Engineer",
-  "company": "Okta",
-  "source": "Greenhouse",
-  "dup_of": "Senior Software Engineer"
- },
- {
-  "reason": "key",
   "title": "Staff Site Reliability Engineer ",
   "company": "Okta",
   "source": "Greenhouse",
   "dup_of": "Staff Site Reliability Engineer"
- },
- {
-  "reason": "key",
-  "title": "Staff Software Engineer",
-  "company": "Okta",
-  "source": "Greenhouse",
-  "dup_of": "Staff Software Engineer"
  },
  {
   "reason": "key",
@@ -834,10 +827,10 @@
  },
  {
   "reason": "key",
-  "title": "Business Operations - General Manager - CST Travel",
+  "title": "GM-Legal Contracts",
   "company": "Paytm",
   "source": "Lever",
-  "dup_of": "Business Operations - General Manager - CST Travel"
+  "dup_of": "GM- Legal Contracts"
  },
  {
   "reason": "key",
@@ -845,6 +838,13 @@
   "company": "Paytm",
   "source": "Lever",
   "dup_of": "KAM - Manager - Paytm Ads"
+ },
+ {
+  "reason": "key",
+  "title": "Talent Acquisition Intern",
+  "company": "Paytm",
+  "source": "Lever",
+  "dup_of": "Talent Acquisition Intern"
  },
  {
   "reason": "key",
@@ -908,6 +908,13 @@
   "company": "Pure Storage",
   "source": "Greenhouse",
   "dup_of": "Member of Technical Staff, Backend (Product Security) "
+ },
+ {
+  "reason": "key",
+  "title": "Salesforce Developer",
+  "company": "Pure Storage",
+  "source": "Greenhouse",
+  "dup_of": "Salesforce Developer"
  },
  {
   "reason": "key",
@@ -1034,13 +1041,6 @@
   "company": "Stripe",
   "source": "Greenhouse",
   "dup_of": "SDC Recruiter"
- },
- {
-  "reason": "key",
-  "title": "Strategy and Analytics Business Partner",
-  "company": "Stripe",
-  "source": "Greenhouse",
-  "dup_of": "Strategy and Analytics Business Partner"
  },
  {
   "reason": "key",
@@ -1268,10 +1268,10 @@
  },
  {
   "reason": "key",
-  "title": "Growth Manager I",
+  "title": "Captain 2",
   "company": "Swiggy",
   "source": "SmartRecruiters",
-  "dup_of": "Growth Manager I"
+  "dup_of": "Captain 2"
  },
  {
   "reason": "key",
@@ -1499,6 +1499,13 @@
  },
  {
   "reason": "key",
+  "title": "Senior Manager- Category",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Manager - Category"
+ },
+ {
+  "reason": "key",
   "title": "Tele - Sales",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1545,6 +1552,13 @@
   "company": "Zscaler",
   "source": "Greenhouse",
   "dup_of": "Professional Services Consultant"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Software Development Engineer",
+  "company": "Zscaler",
+  "source": "Greenhouse",
+  "dup_of": "Senior Software Development Engineer"
  },
  {
   "reason": "key",
