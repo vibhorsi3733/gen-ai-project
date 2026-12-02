@@ -148,13 +148,6 @@
  },
  {
   "reason": "key",
-  "title": "HiL Test Engineer",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "HiL Test Engineer"
- },
- {
-  "reason": "key",
   "title": "IN_Bosch Rexroth India_Engineer / Executive_Design",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -166,13 +159,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "IN_RBAI_Maintenance Engineer_Charcon_Mechanical"
- },
- {
-  "reason": "key",
-  "title": "IN_RBIN_Assistant Manager/ Deputy Manager_Project Management_NaP/MFC",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "IN_RBIN_Assistant Manager/ Deputy Manager_Project Management_NaP/MFC"
  },
  {
   "reason": "key",
@@ -463,13 +449,6 @@
  },
  {
   "reason": "key",
-  "title": "Test Engineer -MBD/MiL/SiL",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Test Engineer -MBD/MiL/SiL"
- },
- {
-  "reason": "key",
   "title": "VM Brakes -  Algorithm Software Developer [ Indian OEM]",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -519,6 +498,13 @@
  },
  {
   "reason": "key",
+  "title": "Solutions Architect",
+  "company": "Databricks",
+  "source": "Greenhouse",
+  "dup_of": "Solutions Architect"
+ },
+ {
+  "reason": "key",
   "title": "Staff Software Engineer - Data Platform",
   "company": "Databricks",
   "source": "Greenhouse",
@@ -561,6 +547,13 @@
  },
  {
   "reason": "key",
+  "title": "Senior Big Data Engineer",
+  "company": "Experian",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Big Data Engineer"
+ },
+ {
+  "reason": "key",
   "title": "Senior Data Protection Engineer",
   "company": "Experian",
   "source": "SmartRecruiters",
@@ -572,34 +565,6 @@
   "company": "Experian",
   "source": "SmartRecruiters",
   "dup_of": "Senior Software Engineer"
- },
- {
-  "reason": "key",
-  "title": "Lead - Solution Engineer",
-  "company": "Freshworks",
-  "source": "SmartRecruiters",
-  "dup_of": "Lead - Solution Engineer"
- },
- {
-  "reason": "key",
-  "title": "Lead - Solution Engineer",
-  "company": "Freshworks",
-  "source": "SmartRecruiters",
-  "dup_of": "Lead - Solution Engineer"
- },
- {
-  "reason": "key",
-  "title": "Lead - Solution Engineer",
-  "company": "Freshworks",
-  "source": "SmartRecruiters",
-  "dup_of": "Lead - Solution Engineer"
- },
- {
-  "reason": "key",
-  "title": "Lead - Solution Engineer",
-  "company": "Freshworks",
-  "source": "SmartRecruiters",
-  "dup_of": "Lead - Solution Engineer"
  },
  {
   "reason": "key",
@@ -652,6 +617,13 @@
  },
  {
   "reason": "key",
+  "title": "Research Associate",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Research Associate"
+ },
+ {
+  "reason": "key",
   "title": "Senior Research Analyst",
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
@@ -659,10 +631,31 @@
  },
  {
   "reason": "key",
+  "title": "Senior Research Executive",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Research Executive"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Research Executive",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Research Executive"
+ },
+ {
+  "reason": "key",
   "title": "Software Engineer",
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
   "dup_of": "Software Engineer"
+ },
+ {
+  "reason": "key",
+  "title": "Sr. Customer Support Analyst",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Sr. Customer Support Analyst"
  },
  {
   "reason": "key",
@@ -792,7 +785,7 @@
  },
  {
   "reason": "key",
-  "title": "Staff Software Engineer ",
+  "title": "Staff Software Engineer",
   "company": "Okta",
   "source": "Greenhouse",
   "dup_of": "Staff Software Engineer"
@@ -834,13 +827,6 @@
  },
  {
   "reason": "key",
-  "title": "KAM - Manager - Paytm Ads (Mumbai)",
-  "company": "Paytm",
-  "source": "Lever",
-  "dup_of": "KAM - Manager - Paytm Ads"
- },
- {
-  "reason": "key",
   "title": "Talent Acquisition Intern",
   "company": "Paytm",
   "source": "Lever",
@@ -852,6 +838,13 @@
   "company": "Pure Storage",
   "source": "Greenhouse",
   "dup_of": "Engineering Manager - Flash Array"
+ },
+ {
+  "reason": "key",
+  "title": "Member of Technical Staff ",
+  "company": "Pure Storage",
+  "source": "Greenhouse",
+  "dup_of": "Member of Technical Staff"
  },
  {
   "reason": "key",
@@ -1051,10 +1044,10 @@
  },
  {
   "reason": "key",
-  "title": "Account Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Account Manager"
+  "title": "Senior Software Engineer I",
+  "company": "Sumo Logic",
+  "source": "Greenhouse",
+  "dup_of": "Senior Software Engineer I"
  },
  {
   "reason": "key",
@@ -1268,13 +1261,6 @@
  },
  {
   "reason": "key",
-  "title": "Captain 2",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Captain 2"
- },
- {
-  "reason": "key",
   "title": "Growth Manager I",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1304,13 +1290,6 @@
  {
   "reason": "key",
   "title": "Growth Manager II",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Growth Manager II"
- },
- {
-  "reason": "key",
-  "title": "Growth Manager II ",
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Growth Manager II"
@@ -1384,13 +1363,6 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Sales Manager - II"
- },
- {
-  "reason": "key",
-  "title": "Sales Manager I",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Sales Manager I"
  },
  {
   "reason": "key",
@@ -1559,13 +1531,6 @@
   "company": "Zscaler",
   "source": "Greenhouse",
   "dup_of": "Senior Software Development Engineer"
- },
- {
-  "reason": "key",
-  "title": "Senior Staff Software Development Engineer",
-  "company": "Zscaler",
-  "source": "Greenhouse",
-  "dup_of": " Senior Staff Software Development Engineer "
  },
  {
   "reason": "key",
