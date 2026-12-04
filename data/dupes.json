@@ -78,17 +78,10 @@
  },
  {
   "reason": "key",
-  "title": "Embedded SW Developer",
+  "title": "Developer : C++/ADAS",
   "company": "Bosch",
   "source": "SmartRecruiters",
-  "dup_of": "Embedded SW Developer"
- },
- {
-  "reason": "key",
-  "title": "Embedded SW engineer - EPT2",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Embedded SW engineer - EPT2"
+  "dup_of": "Developer : C++/ADAS"
  },
  {
   "reason": "key",
@@ -194,6 +187,13 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Manual & Automation Testing"
+ },
+ {
+  "reason": "key",
+  "title": "Mech Design Engineer (Specialist)- Machine Building, Station Design & Industrial Conveyors",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Mech Design Engineer (Specialist)- Machine Building, Station Design & Industrial Conveyors"
  },
  {
   "reason": "key",
@@ -334,13 +334,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "ServiceNow Developer – KM & VA"
- },
- {
-  "reason": "key",
-  "title": "ServiceNow Developer – Service Catalog & Employee Portal",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "ServiceNow Developer – Service Catalog & Employee Portal"
  },
  {
   "reason": "key",
@@ -540,13 +533,6 @@
  },
  {
   "reason": "key",
-  "title": "Risk Analyst – Data Science & Analytics",
-  "company": "Experian",
-  "source": "SmartRecruiters",
-  "dup_of": "Risk Analyst – Data Science & Analytics"
- },
- {
-  "reason": "key",
   "title": "Senior Big Data Engineer",
   "company": "Experian",
   "source": "SmartRecruiters",
@@ -673,13 +659,6 @@
  },
  {
   "reason": "key",
-  "title": "Manager, Engineering",
-  "company": "Okta",
-  "source": "Greenhouse",
-  "dup_of": "Manager, Engineering"
- },
- {
-  "reason": "key",
   "title": "Manager, Site Reliability Engineer",
   "company": "Okta",
   "source": "Greenhouse",
@@ -736,10 +715,17 @@
  },
  {
   "reason": "key",
-  "title": "Staff Site Reliability Engineer ",
+  "title": "Senior Software Engineer",
   "company": "Okta",
   "source": "Greenhouse",
-  "dup_of": "Staff Site Reliability Engineer"
+  "dup_of": "Senior Software Engineer"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Software Engineer ",
+  "company": "Okta",
+  "source": "Greenhouse",
+  "dup_of": "Senior Software Engineer"
  },
  {
   "reason": "key",
@@ -925,13 +911,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior Security Operations Engineer",
-  "company": "Pure Storage",
-  "source": "Greenhouse",
-  "dup_of": "Senior Security Operations Engineer"
- },
- {
-  "reason": "key",
   "title": "ServiceNow Platform Support",
   "company": "Pure Storage",
   "source": "Greenhouse",
@@ -981,48 +960,6 @@
  },
  {
   "reason": "key",
-  "title": "Advisory Solution Consultant",
-  "company": "ServiceNow",
-  "source": "SmartRecruiters",
-  "dup_of": "Advisory Solution Consultant"
- },
- {
-  "reason": "key",
-  "title": "Principal Platform Architect",
-  "company": "ServiceNow",
-  "source": "SmartRecruiters",
-  "dup_of": "Principal Platform Architect"
- },
- {
-  "reason": "key",
-  "title": "Principal Platform Architect",
-  "company": "ServiceNow",
-  "source": "SmartRecruiters",
-  "dup_of": "Principal Platform Architect"
- },
- {
-  "reason": "key",
-  "title": "Senior Solution Sales Executive",
-  "company": "ServiceNow",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Solution Sales Executive"
- },
- {
-  "reason": "key",
-  "title": "Senior Solution Sales Executive",
-  "company": "ServiceNow",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Solution Sales Executive"
- },
- {
-  "reason": "key",
-  "title": "Staff Software Engineer",
-  "company": "ServiceNow",
-  "source": "SmartRecruiters",
-  "dup_of": "Staff Software Engineer"
- },
- {
-  "reason": "key",
   "title": "Legal Entity Controller",
   "company": "Stripe",
   "source": "Greenhouse",
@@ -1041,6 +978,13 @@
   "company": "Sumo Logic",
   "source": "Greenhouse",
   "dup_of": "Senior Product Manager I"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Software Engineer I",
+  "company": "Sumo Logic",
+  "source": "Greenhouse",
+  "dup_of": "Senior Software Engineer I"
  },
  {
   "reason": "key",
@@ -1212,24 +1156,10 @@
  },
  {
   "reason": "key",
-  "title": "Account Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Account Manager"
- },
- {
-  "reason": "key",
   "title": "Assistant Manager- CX & Ops",
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Assistant Manager - CX & Ops"
- },
- {
-  "reason": "key",
-  "title": "Associate Account Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Associate Account Manager"
  },
  {
   "reason": "key",
@@ -1468,13 +1398,6 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Senior Executive - RBP"
- },
- {
-  "reason": "key",
-  "title": "Senior Manager- Category",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Manager - Category"
  },
  {
   "reason": "key",

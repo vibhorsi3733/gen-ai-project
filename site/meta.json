@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-02T21:49:26.759332+00:00",
- "total_posts": 738,
- "entry_posts": 738,
- "intern_or_fresher_posts": 114,
+ "updated_at": "2026-12-04T01:18:15.173039+00:00",
+ "total_posts": 726,
+ "entry_posts": 726,
+ "intern_or_fresher_posts": 113,
  "sources": [
   "Ashby",
   "Greenhouse",
@@ -10,7 +10,7 @@
   "SmartRecruiters",
   "Workable"
  ],
- "boards": 33,
+ "boards": 32,
  "model": "keyword rules (LLM unavailable)",
  "usd_per_1000_posts": null
 }
