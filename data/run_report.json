@@ -1,35 +1,35 @@
 {
- "at": "2026-12-04T01:18:15.173039+00:00",
+ "at": "2026-12-05T08:10:36.500738+00:00",
  "sources": {
   "greenhouse:databricks": {
    "ok": true,
-   "total": 857,
-   "india": 59
+   "total": 847,
+   "india": 62
   },
   "greenhouse:okta": {
    "ok": true,
-   "total": 367,
-   "india": 106
+   "total": 360,
+   "india": 105
   },
   "greenhouse:zscaler": {
    "ok": true,
-   "total": 382,
-   "india": 100
+   "total": 368,
+   "india": 99
   },
   "greenhouse:mongodb": {
    "ok": true,
-   "total": 431,
-   "india": 75
+   "total": 432,
+   "india": 73
   },
   "greenhouse:purestorage": {
    "ok": true,
-   "total": 428,
-   "india": 69
+   "total": 438,
+   "india": 74
   },
   "greenhouse:stripe": {
    "ok": true,
-   "total": 760,
-   "india": 47
+   "total": 750,
+   "india": 46
   },
   "greenhouse:inmobi": {
    "ok": true,
@@ -38,8 +38,8 @@
   },
   "greenhouse:gitlab": {
    "ok": true,
-   "total": 237,
-   "india": 29
+   "total": 231,
+   "india": 26
   },
   "greenhouse:sigmoid": {
    "ok": true,
@@ -48,18 +48,18 @@
   },
   "greenhouse:rubrik": {
    "ok": true,
-   "total": 229,
+   "total": 230,
    "india": 38
   },
   "greenhouse:toast": {
    "ok": true,
-   "total": 292,
+   "total": 293,
    "india": 15
   },
   "greenhouse:elastic": {
    "ok": true,
-   "total": 367,
-   "india": 15
+   "total": 364,
+   "india": 16
   },
   "greenhouse:hackerrank": {
    "ok": true,
@@ -69,7 +69,7 @@
   "greenhouse:sumologic": {
    "ok": true,
    "total": 28,
-   "india": 13
+   "india": 12
   },
   "greenhouse:druva": {
    "ok": true,
@@ -83,13 +83,13 @@
   },
   "lever:paytm": {
    "ok": true,
-   "total": 188,
-   "india": 166
+   "total": 184,
+   "india": 164
   },
   "lever:meesho": {
    "ok": true,
-   "total": 62,
-   "india": 62
+   "total": 60,
+   "india": 60
   },
   "lever:hevodata": {
    "ok": true,
@@ -98,8 +98,8 @@
   },
   "lever:zeta": {
    "ok": true,
-   "total": 36,
-   "india": 32
+   "total": 37,
+   "india": 33
   },
   "lever:fampay": {
    "ok": true,
@@ -113,13 +113,13 @@
   },
   "lever:cred": {
    "ok": true,
-   "total": 12,
-   "india": 11
+   "total": 11,
+   "india": 10
   },
   "smartrecruiters:Swiggy": {
    "ok": true,
-   "total": 144,
-   "india": 144
+   "total": 141,
+   "india": 141
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -138,13 +138,13 @@
   },
   "smartrecruiters:Experian": {
    "ok": true,
-   "total": 45,
-   "india": 45
+   "total": 46,
+   "india": 46
   },
   "workable:apna": {
    "ok": true,
-   "total": 157,
-   "india": 157
+   "total": 158,
+   "india": 158
   },
   "ashby:sarvam": {
    "ok": true,
@@ -174,19 +174,19 @@
   }
  },
  "tagging": {
-  "total": 726,
+  "total": 722,
   "cache_hits": 0,
   "llm_tagged": 0,
-  "fallback": 726,
+  "fallback": 722,
   "batch_retries": 0,
   "llm_status": "no API key (set ANTHROPIC_API_KEY or GEMINI_API_KEY)",
   "model": null,
-  "senior_title_dropped": 1075,
+  "senior_title_dropped": 1074,
   "placeholder_dropped": 1
  },
- "entry_level": 726,
+ "entry_level": 722,
  "intern_or_fresher": 113,
- "published": 726,
+ "published": 722,
  "carried_over": 0,
  "failing_sources": {},
  "guard": null

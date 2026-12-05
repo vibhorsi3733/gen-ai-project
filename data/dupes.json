@@ -36,6 +36,13 @@
  },
  {
   "reason": "key",
+  "title": "Application Engineering ADAS",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Application Engineering ADAS"
+ },
+ {
+  "reason": "key",
   "title": "BGSW_2026_Sr.SAP_EWM-MFS_Consultant",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -47,6 +54,13 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "C++ experts for ADAS HiL Framework development"
+ },
+ {
+  "reason": "key",
+  "title": "Calibration Engineer - Gasoline at Pune",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Calibration Engineer - Gasoline at Pune"
  },
  {
   "reason": "key",
@@ -148,6 +162,13 @@
  },
  {
   "reason": "key",
+  "title": "IN_Bosch Rexroth India_Engineer / Executive_Project Purchasing",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "IN_Bosch Rexroth India_Engineer / Executive_Project Purchasing"
+ },
+ {
+  "reason": "key",
   "title": "IN_RBAI_Maintenance Engineer_Charcon_Mechanical",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -190,13 +211,6 @@
  },
  {
   "reason": "key",
-  "title": "Mech Design Engineer (Specialist)- Machine Building, Station Design & Industrial Conveyors",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Mech Design Engineer (Specialist)- Machine Building, Station Design & Industrial Conveyors"
- },
- {
-  "reason": "key",
   "title": "Power BI Developer",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -236,6 +250,13 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Senior Data Scientist – AI, Data Engineering & Intelligent Automation"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Design Engineer - ECU Mechanics",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Design Engineer - ECU Mechanics"
  },
  {
   "reason": "key",
@@ -631,10 +652,10 @@
  },
  {
   "reason": "key",
-  "title": "Software Engineer",
+  "title": "Senior Research Executive",
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
-  "dup_of": "Software Engineer"
+  "dup_of": "Senior Research Executive"
  },
  {
   "reason": "key",
@@ -988,13 +1009,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior Software Engineer I",
-  "company": "Sumo Logic",
-  "source": "Greenhouse",
-  "dup_of": "Senior Software Engineer I"
- },
- {
-  "reason": "key",
   "title": "Account Manager",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1338,13 +1352,6 @@
  },
  {
   "reason": "key",
-  "title": "Sales Manager I",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Sales Manager I"
- },
- {
-  "reason": "key",
   "title": "Sales Manager II",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1489,13 +1496,6 @@
   "company": "Zscaler",
   "source": "Greenhouse",
   "dup_of": "Sr. Staff Software Development Engineer"
- },
- {
-  "reason": "key",
-  "title": "Staff Software Development Engineer",
-  "company": "Zscaler",
-  "source": "Greenhouse",
-  "dup_of": "Staff Software Development Engineer"
  },
  {
   "reason": "key",
