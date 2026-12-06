@@ -1,14 +1,14 @@
 {
- "at": "2026-12-05T08:10:36.500738+00:00",
+ "at": "2026-12-06T07:55:54.868102+00:00",
  "sources": {
   "greenhouse:databricks": {
    "ok": true,
-   "total": 847,
+   "total": 846,
    "india": 62
   },
   "greenhouse:okta": {
    "ok": true,
-   "total": 360,
+   "total": 358,
    "india": 105
   },
   "greenhouse:zscaler": {
@@ -23,8 +23,8 @@
   },
   "greenhouse:purestorage": {
    "ok": true,
-   "total": 438,
-   "india": 74
+   "total": 437,
+   "india": 72
   },
   "greenhouse:stripe": {
    "ok": true,
@@ -53,12 +53,12 @@
   },
   "greenhouse:toast": {
    "ok": true,
-   "total": 293,
-   "india": 15
+   "total": 294,
+   "india": 16
   },
   "greenhouse:elastic": {
    "ok": true,
-   "total": 364,
+   "total": 366,
    "india": 16
   },
   "greenhouse:hackerrank": {
@@ -118,8 +118,8 @@
   },
   "smartrecruiters:Swiggy": {
    "ok": true,
-   "total": 141,
-   "india": 141
+   "total": 140,
+   "india": 140
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -153,8 +153,8 @@
   },
   "smartrecruiters:NielsenIQ": {
    "ok": true,
-   "total": 90,
-   "india": 90
+   "total": 89,
+   "india": 89
   },
   "greenhouse:zinnia": {
    "ok": true,
@@ -174,19 +174,19 @@
   }
  },
  "tagging": {
-  "total": 722,
+  "total": 718,
   "cache_hits": 0,
   "llm_tagged": 0,
-  "fallback": 722,
+  "fallback": 718,
   "batch_retries": 0,
   "llm_status": "no API key (set ANTHROPIC_API_KEY or GEMINI_API_KEY)",
   "model": null,
   "senior_title_dropped": 1074,
   "placeholder_dropped": 1
  },
- "entry_level": 722,
+ "entry_level": 718,
  "intern_or_fresher": 113,
- "published": 722,
+ "published": 718,
  "carried_over": 0,
  "failing_sources": {},
  "guard": null
