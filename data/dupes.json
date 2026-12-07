@@ -43,6 +43,20 @@
  },
  {
   "reason": "key",
+  "title": "Application Engineering ADAS",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Application Engineering ADAS"
+ },
+ {
+  "reason": "key",
+  "title": "Application Engineering ADAS",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Application Engineering ADAS"
+ },
+ {
+  "reason": "key",
   "title": "Associate project Manager",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -103,6 +117,13 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Developer : C++/ADAS"
+ },
+ {
+  "reason": "key",
+  "title": "Embedded SW Developer",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Embedded SW Developer"
  },
  {
   "reason": "key",
@@ -362,27 +383,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "ServiceNow Developer – KM & VA"
- },
- {
-  "reason": "key",
-  "title": "Software_Architect_EBH_10+Years",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Software_Architect_EBH_10+Years"
- },
- {
-  "reason": "key",
-  "title": "Software_Architect_EBH_10+Years",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Software_Architect_EBH_10+Years"
- },
- {
-  "reason": "key",
-  "title": "Software_Architect_EBH_10+Years",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Software_Architect_EBH_10+Years"
  },
  {
   "reason": "key",
@@ -1002,13 +1002,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior Product Manager I",
-  "company": "Sumo Logic",
-  "source": "Greenhouse",
-  "dup_of": "Senior Product Manager I"
- },
- {
-  "reason": "key",
   "title": "Senior Software Engineer I",
   "company": "Sumo Logic",
   "source": "Greenhouse",
@@ -1212,6 +1205,13 @@
  },
  {
   "reason": "key",
+  "title": "Growth Manager",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Growth Manager"
+ },
+ {
+  "reason": "key",
   "title": "Growth Manager I",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1244,13 +1244,6 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Growth Manager II"
- },
- {
-  "reason": "key",
-  "title": "Key Account Manager ",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Key Account Manager "
  },
  {
   "reason": "key",
@@ -1310,13 +1303,6 @@
  },
  {
   "reason": "key",
-  "title": "Sales Manager - II",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Sales Manager - II"
- },
- {
-  "reason": "key",
   "title": "Sales Manager I",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1356,13 +1342,6 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Sales Manager I"
- },
- {
-  "reason": "key",
-  "title": "Sales Manager II",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Sales Manager II"
  },
  {
   "reason": "key",
