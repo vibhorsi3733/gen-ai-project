@@ -64,13 +64,6 @@
  },
  {
   "reason": "key",
-  "title": "BGSW_2026_Sr.SAP_EWM-MFS_Consultant",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "BGSW_2026_Sr.SAP_EWM-MFS_Consultant"
- },
- {
-  "reason": "key",
   "title": "C++ experts for ADAS HiL Framework development",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -239,6 +232,13 @@
  },
  {
   "reason": "key",
+  "title": "Microsoft Fabric Platform Administrator",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Microsoft Fabric Platform Administrator"
+ },
+ {
+  "reason": "key",
   "title": "Power BI Developer",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -337,6 +337,13 @@
  },
  {
   "reason": "key",
+  "title": "Senior Hardware Design Engineer – Braking Systems",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Hardware Design Engineer – Braking Systems"
+ },
+ {
+  "reason": "key",
   "title": "Senior Python Developer_EDC3",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -362,13 +369,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Senior iOS Developer_ECT"
- },
- {
-  "reason": "key",
-  "title": "Senior_Project_Manager_EBH",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Project Manager_EBH"
  },
  {
   "reason": "key",
@@ -624,6 +624,13 @@
  },
  {
   "reason": "key",
+  "title": "Technical Services Engineer",
+  "company": "MongoDB",
+  "source": "Greenhouse",
+  "dup_of": "Technical Services Engineer"
+ },
+ {
+  "reason": "key",
   "title": "Research Analyst",
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
@@ -635,6 +642,13 @@
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
   "dup_of": "Research Associate"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Program Manager",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Program Manager"
  },
  {
   "reason": "key",
@@ -750,6 +764,13 @@
  },
  {
   "reason": "key",
+  "title": "Senior Software Engineer",
+  "company": "Okta",
+  "source": "Greenhouse",
+  "dup_of": "Senior Software Engineer"
+ },
+ {
+  "reason": "key",
   "title": "Senior Software Engineer ",
   "company": "Okta",
   "source": "Greenhouse",
@@ -806,7 +827,7 @@
  },
  {
   "reason": "key",
-  "title": "Staff Software Engineer ",
+  "title": "Staff Software Engineer",
   "company": "Okta",
   "source": "Greenhouse",
   "dup_of": "Staff Software Engineer"
@@ -817,13 +838,6 @@
   "company": "Okta",
   "source": "Greenhouse",
   "dup_of": "Staff Software Engineer"
- },
- {
-  "reason": "key",
-  "title": "Staff Software Engineer - Full Stack",
-  "company": "Okta",
-  "source": "Greenhouse",
-  "dup_of": "Staff Software Engineer - Full Stack"
  },
  {
   "reason": "key",
@@ -999,13 +1013,6 @@
   "company": "Stripe",
   "source": "Greenhouse",
   "dup_of": "SDC Recruiter"
- },
- {
-  "reason": "key",
-  "title": "Senior Software Engineer I",
-  "company": "Sumo Logic",
-  "source": "Greenhouse",
-  "dup_of": "Senior Software Engineer I"
  },
  {
   "reason": "key",
@@ -1205,13 +1212,6 @@
  },
  {
   "reason": "key",
-  "title": "Growth Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Growth Manager"
- },
- {
-  "reason": "key",
   "title": "Growth Manager I",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1247,10 +1247,17 @@
  },
  {
   "reason": "key",
-  "title": "Key Account Manager ",
+  "title": "Growth Manager II",
   "company": "Swiggy",
   "source": "SmartRecruiters",
-  "dup_of": "Key Account Manager "
+  "dup_of": "Growth Manager II"
+ },
+ {
+  "reason": "key",
+  "title": "Growth Manager II",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Growth Manager II"
  },
  {
   "reason": "key",
@@ -1261,10 +1268,10 @@
  },
  {
   "reason": "key",
-  "title": "Sales Manager",
+  "title": "Key Account Manager ",
   "company": "Swiggy",
   "source": "SmartRecruiters",
-  "dup_of": "Sales Manager"
+  "dup_of": "Key Account Manager "
  },
  {
   "reason": "key",
@@ -1362,13 +1369,6 @@
   "title": "Sales Manager II",
   "company": "Swiggy",
   "source": "SmartRecruiters",
-  "dup_of": "Sales Manager - II"
- },
- {
-  "reason": "key",
-  "title": "Sales Manager II",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
   "dup_of": "Sales Manager II"
  },
  {
@@ -1408,6 +1408,13 @@
  },
  {
   "reason": "key",
+  "title": "Compliance Specialist",
+  "company": "Zinnia",
+  "source": "Greenhouse",
+  "dup_of": "Compliance Specialist"
+ },
+ {
+  "reason": "key",
   "title": "Account Executive - Majors",
   "company": "Zscaler",
   "source": "Greenhouse",
@@ -1419,13 +1426,6 @@
   "company": "Zscaler",
   "source": "Greenhouse",
   "dup_of": "Account Executive  - Majors"
- },
- {
-  "reason": "key",
-  "title": "Escalation Engineer - ZIA/ZPA",
-  "company": "Zscaler",
-  "source": "Greenhouse",
-  "dup_of": "Escalation Engineer - ZIA/ZPA"
  },
  {
   "reason": "key",
@@ -1783,6 +1783,13 @@
   "company": "apna",
   "source": "Workable",
   "dup_of": "Enterprise Sales Manager - Gurgaon"
+ },
+ {
+  "reason": "key",
+  "title": "Full Stack Software Developer",
+  "company": "apna",
+  "source": "Workable",
+  "dup_of": "Full Stack Software Developer"
  },
  {
   "reason": "key",
