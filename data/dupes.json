@@ -183,6 +183,13 @@
  },
  {
   "reason": "key",
+  "title": "IN_Bosch Rexroth India_Engineer / Executive_Design",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "IN_Bosch Rexroth India_Engineer / Executive_Design"
+ },
+ {
+  "reason": "key",
   "title": "IN_Bosch Rexroth India_Engineer / Executive_Project Purchasing",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -194,13 +201,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "IN_RBAI_Maintenance Engineer_Charcon_Mechanical"
- },
- {
-  "reason": "key",
-  "title": "In_Bosch Rexroth India_Sales Engineer/Astt. Manager_Pune",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "In_Bosch Rexroth India_ Sales Engineer/ Astt. Manager_Pune"
  },
  {
   "reason": "key",
@@ -491,6 +491,13 @@
  },
  {
   "reason": "key",
+  "title": "Vehicle Diagnostic Content Author",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Vehicle Diagnostic Content Author"
+ },
+ {
+  "reason": "key",
   "title": "Deployment Strategist",
   "company": "Databricks",
   "source": "Greenhouse",
@@ -554,20 +561,6 @@
  },
  {
   "reason": "key",
-  "title": "Risk Analyst – Data Science & Analytics",
-  "company": "Experian",
-  "source": "SmartRecruiters",
-  "dup_of": "Risk Analyst – Data Science & Analytics"
- },
- {
-  "reason": "key",
-  "title": "Senior Big Data Engineer",
-  "company": "Experian",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Big Data Engineer"
- },
- {
-  "reason": "key",
   "title": "Senior Data Protection Engineer",
   "company": "Experian",
   "source": "SmartRecruiters",
@@ -607,6 +600,20 @@
   "company": "MongoDB",
   "source": "Greenhouse",
   "dup_of": "Senior Data Analyst"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Software Engineer",
+  "company": "MongoDB",
+  "source": "Greenhouse",
+  "dup_of": "Senior Software Engineer"
+ },
+ {
+  "reason": "key",
+  "title": "Solutions Architect",
+  "company": "MongoDB",
+  "source": "Greenhouse",
+  "dup_of": "Solutions Architect"
  },
  {
   "reason": "key",
@@ -866,13 +873,6 @@
   "company": "Pure Storage",
   "source": "Greenhouse",
   "dup_of": "Engineering Manager - Flash Array"
- },
- {
-  "reason": "key",
-  "title": "Member of Technical Staff ",
-  "company": "Pure Storage",
-  "source": "Greenhouse",
-  "dup_of": "Member of Technical Staff"
  },
  {
   "reason": "key",
@@ -1177,10 +1177,10 @@
  },
  {
   "reason": "key",
-  "title": "Assistant Manager- CX & Ops",
+  "title": "Account Manager ",
   "company": "Swiggy",
   "source": "SmartRecruiters",
-  "dup_of": "Assistant Manager - CX & Ops"
+  "dup_of": "Account Manager"
  },
  {
   "reason": "key",
