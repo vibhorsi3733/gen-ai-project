@@ -365,13 +365,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior iOS Developer_ECT",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior iOS Developer_ECT"
- },
- {
-  "reason": "key",
   "title": "ServiceNow Automation Developer",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -383,6 +376,13 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "ServiceNow Developer – KM & VA"
+ },
+ {
+  "reason": "key",
+  "title": "ServiceNow Developer – Service Catalog & Employee Portal",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "ServiceNow Developer – Service Catalog & Employee Portal"
  },
  {
   "reason": "key",
@@ -610,6 +610,13 @@
  },
  {
   "reason": "key",
+  "title": "Software Engineer 3",
+  "company": "MongoDB",
+  "source": "Greenhouse",
+  "dup_of": "Software Engineer 3"
+ },
+ {
+  "reason": "key",
   "title": "Solutions Architect",
   "company": "MongoDB",
   "source": "Greenhouse",
@@ -635,6 +642,13 @@
   "company": "MongoDB",
   "source": "Greenhouse",
   "dup_of": "Technical Services Engineer"
+ },
+ {
+  "reason": "key",
+  "title": "Lead Data Scientist",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Lead Data Scientist"
  },
  {
   "reason": "key",
@@ -876,6 +890,13 @@
  },
  {
   "reason": "key",
+  "title": "Member of Technical Staff - FlashArray",
+  "company": "Pure Storage",
+  "source": "Greenhouse",
+  "dup_of": "Member of Technical Staff - FlashArray"
+ },
+ {
+  "reason": "key",
   "title": "Member of Technical Staff - FlashArray ",
   "company": "Pure Storage",
   "source": "Greenhouse",
@@ -929,27 +950,6 @@
   "company": "Pure Storage",
   "source": "Greenhouse",
   "dup_of": "Member of Technical Staff, Backend (Product Security) "
- },
- {
-  "reason": "key",
-  "title": "Salesforce Developer",
-  "company": "Pure Storage",
-  "source": "Greenhouse",
-  "dup_of": "Salesforce Developer"
- },
- {
-  "reason": "key",
-  "title": "Senior Quality Assurance Engineer -Salesforce + CPQ ",
-  "company": "Pure Storage",
-  "source": "Greenhouse",
-  "dup_of": "Senior Quality Assurance Engineer -Salesforce + CPQ"
- },
- {
-  "reason": "key",
-  "title": "Senior Quality Assurance Engineer -Salesforce + CPQ ",
-  "company": "Pure Storage",
-  "source": "Greenhouse",
-  "dup_of": "Senior Quality Assurance Engineer -Salesforce + CPQ"
  },
  {
   "reason": "key",
@@ -1016,17 +1016,10 @@
  },
  {
   "reason": "key",
-  "title": "Account Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Account Manager"
- },
- {
-  "reason": "key",
-  "title": "Account Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Account Manager"
+  "title": "Senior Software Engineer I",
+  "company": "Sumo Logic",
+  "source": "Greenhouse",
+  "dup_of": "Senior Software Engineer I"
  },
  {
   "reason": "key",
@@ -1212,10 +1205,10 @@
  },
  {
   "reason": "key",
-  "title": "Growth Manager I",
+  "title": "Growth Manager",
   "company": "Swiggy",
   "source": "SmartRecruiters",
-  "dup_of": "Growth Manager I"
+  "dup_of": "Growth Manager"
  },
  {
   "reason": "key",
@@ -1233,10 +1226,17 @@
  },
  {
   "reason": "key",
-  "title": "Growth Manager II",
+  "title": "Growth Manager I",
   "company": "Swiggy",
   "source": "SmartRecruiters",
-  "dup_of": "Growth Manager II"
+  "dup_of": "Growth Manager I"
+ },
+ {
+  "reason": "key",
+  "title": "Growth Manager I",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Growth Manager I"
  },
  {
   "reason": "key",
@@ -1258,13 +1258,6 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Growth Manager II"
- },
- {
-  "reason": "key",
-  "title": "Key Account Manager ",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Key Account Manager "
  },
  {
   "reason": "key",
@@ -1412,20 +1405,6 @@
   "company": "Zinnia",
   "source": "Greenhouse",
   "dup_of": "Compliance Specialist"
- },
- {
-  "reason": "key",
-  "title": "Account Executive - Majors",
-  "company": "Zscaler",
-  "source": "Greenhouse",
-  "dup_of": "Account Executive  - Majors"
- },
- {
-  "reason": "key",
-  "title": "Account Executive, Majors",
-  "company": "Zscaler",
-  "source": "Greenhouse",
-  "dup_of": "Account Executive  - Majors"
  },
  {
   "reason": "key",
