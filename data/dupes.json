@@ -505,13 +505,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior Staff Software Engineer (Backend)",
-  "company": "Databricks",
-  "source": "Greenhouse",
-  "dup_of": "Senior Staff Software Engineer (Backend)"
- },
- {
-  "reason": "key",
   "title": "Senior Staff Software Engineer - Backend",
   "company": "Databricks",
   "source": "Greenhouse",
@@ -530,20 +523,6 @@
   "company": "Databricks",
   "source": "Greenhouse",
   "dup_of": "Solutions Architect"
- },
- {
-  "reason": "key",
-  "title": "Staff Software Engineer - Data Platform",
-  "company": "Databricks",
-  "source": "Greenhouse",
-  "dup_of": "Staff Software Engineer (Data Platform)"
- },
- {
-  "reason": "key",
-  "title": "Staff Software Engineer - Ingestion",
-  "company": "Databricks",
-  "source": "Greenhouse",
-  "dup_of": "Staff Software Engineer - Ingestion"
  },
  {
   "reason": "key",
@@ -666,24 +645,10 @@
  },
  {
   "reason": "key",
-  "title": "Senior Program Manager",
-  "company": "NielsenIQ",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Program Manager"
- },
- {
-  "reason": "key",
   "title": "Senior Research Analyst",
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
   "dup_of": "Senior Research Analyst"
- },
- {
-  "reason": "key",
-  "title": "Senior Research Executive",
-  "company": "NielsenIQ",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Research Executive"
  },
  {
   "reason": "key",
@@ -768,13 +733,6 @@
   "company": "Okta",
   "source": "Greenhouse",
   "dup_of": "Senior Site Reliability Engineer"
- },
- {
-  "reason": "key",
-  "title": "Senior Software Engineer",
-  "company": "Okta",
-  "source": "Greenhouse",
-  "dup_of": "Senior Software Engineer"
  },
  {
   "reason": "key",
@@ -1016,10 +974,10 @@
  },
  {
   "reason": "key",
-  "title": "Senior Software Engineer I",
-  "company": "Sumo Logic",
-  "source": "Greenhouse",
-  "dup_of": "Senior Software Engineer I"
+  "title": "Account Manager",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Account Manager"
  },
  {
   "reason": "key",
@@ -1261,17 +1219,17 @@
  },
  {
   "reason": "key",
+  "title": "Growth Manager II",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Growth Manager II"
+ },
+ {
+  "reason": "key",
   "title": "Key Account Manager ",
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Key Account Manager "
- },
- {
-  "reason": "key",
-  "title": "Sales Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Sales Manager"
  },
  {
   "reason": "key",
@@ -1405,6 +1363,13 @@
   "company": "Zinnia",
   "source": "Greenhouse",
   "dup_of": "Compliance Specialist"
+ },
+ {
+  "reason": "key",
+  "title": "HR Business Partner - Operations Functions",
+  "company": "Zinnia",
+  "source": "Greenhouse",
+  "dup_of": "HR Business Partner - Operations Functions"
  },
  {
   "reason": "key",
