@@ -1,13 +1,6 @@
 [
  {
   "reason": "key",
-  "title": " Area Manager – Sales, Workshop Concepts & Services",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": " Area Manager – Sales, Workshop Concepts & Services"
- },
- {
-  "reason": "key",
   "title": "Application Engineering ADAS",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -64,17 +57,17 @@
  },
  {
   "reason": "key",
-  "title": "C++ experts for ADAS HiL Framework development",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "C++ experts for ADAS HiL Framework development"
- },
- {
-  "reason": "key",
   "title": "Calibration Engineer - Gasoline at Pune",
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Calibration Engineer - Gasoline at Pune"
+ },
+ {
+  "reason": "key",
+  "title": "Codebeamer Development and Tool Support",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Codebeamer Development and Tool Support"
  },
  {
   "reason": "key",
@@ -176,6 +169,13 @@
  },
  {
   "reason": "key",
+  "title": "Hardware Safety Engineer",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Hardware Safety Engineer"
+ },
+ {
+  "reason": "key",
   "title": "IN_Bosch Rexroth India_Engineer / Executive_Design",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -211,17 +211,17 @@
  },
  {
   "reason": "key",
-  "title": "Java Full Stack with Java & Angular",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Java Full Stack with Java & Angular"
- },
- {
-  "reason": "key",
   "title": "Linux kernel developer_BSH",
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Linux kernel developer_BSH"
+ },
+ {
+  "reason": "key",
+  "title": "MES Application Engineer-ECF2",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "MES Application Engineer-ECF2"
  },
  {
   "reason": "key",
@@ -239,10 +239,10 @@
  },
  {
   "reason": "key",
-  "title": "Power BI Developer",
+  "title": "QNX / Linux Expert",
   "company": "Bosch",
   "source": "SmartRecruiters",
-  "dup_of": "Power BI Developer"
+  "dup_of": "QNX / Linux Expert"
  },
  {
   "reason": "key",
@@ -250,6 +250,20 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "SAP S4HANA Data Migration – Manager"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Autosar Architect (Classic + Adaptive)",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Autosar Architect (Classic + Adaptive)"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Autosar Architect (Classic + Adaptive)",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Autosar Architect (Classic + Adaptive)"
  },
  {
   "reason": "key",
@@ -344,6 +358,13 @@
  },
  {
   "reason": "key",
+  "title": "Senior Hardware Technical lead",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Hardware Technical lead"
+ },
+ {
+  "reason": "key",
   "title": "Senior Python Developer_EDC3",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -383,6 +404,20 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "ServiceNow Developer – Service Catalog & Employee Portal"
+ },
+ {
+  "reason": "key",
+  "title": "Software Architect – Cockpit Domain (Aurix / Classic AUTOSAR / Safety & Security)",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Software Architect – Cockpit Domain (Aurix / Classic AUTOSAR / Safety & Security)"
+ },
+ {
+  "reason": "key",
+  "title": "Software Engineer_Full_Stack",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Software Engineer_Full_Stack"
  },
  {
   "reason": "key",
@@ -512,13 +547,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior Technical Solutions Engineer (Platform)",
-  "company": "Databricks",
-  "source": "Greenhouse",
-  "dup_of": "Senior Technical Solutions Engineer (Platform)"
- },
- {
-  "reason": "key",
   "title": "Solutions Architect",
   "company": "Databricks",
   "source": "Greenhouse",
@@ -603,6 +631,13 @@
  },
  {
   "reason": "key",
+  "title": "Solutions Architect ",
+  "company": "MongoDB",
+  "source": "Greenhouse",
+  "dup_of": "Solutions Architect"
+ },
+ {
+  "reason": "key",
   "title": "Staff Engineer",
   "company": "MongoDB",
   "source": "Greenhouse",
@@ -621,6 +656,13 @@
   "company": "MongoDB",
   "source": "Greenhouse",
   "dup_of": "Technical Services Engineer"
+ },
+ {
+  "reason": "key",
+  "title": "Expert",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Expert"
  },
  {
   "reason": "key",
@@ -743,24 +785,10 @@
  },
  {
   "reason": "key",
-  "title": "Senior Software Engineer",
-  "company": "Okta",
-  "source": "Greenhouse",
-  "dup_of": "Senior Software Engineer"
- },
- {
-  "reason": "key",
   "title": "Senior Software Engineer ",
   "company": "Okta",
   "source": "Greenhouse",
   "dup_of": "Senior Software Engineer"
- },
- {
-  "reason": "key",
-  "title": "Staff Software Engineer",
-  "company": "Okta",
-  "source": "Greenhouse",
-  "dup_of": "Staff Software Engineer"
  },
  {
   "reason": "key",
@@ -820,6 +848,13 @@
  },
  {
   "reason": "key",
+  "title": "Staff Software Engineer, Windows",
+  "company": "Okta",
+  "source": "Greenhouse",
+  "dup_of": "Staff Software Engineer - Windows"
+ },
+ {
+  "reason": "key",
   "title": "Area Collections Manager - Manager - Lending Collections",
   "company": "Paytm",
   "source": "Lever",
@@ -827,10 +862,10 @@
  },
  {
   "reason": "key",
-  "title": "GM-Legal Contracts",
+  "title": "DGM-Legal Contracts",
   "company": "Paytm",
   "source": "Lever",
-  "dup_of": "GM- Legal Contracts"
+  "dup_of": "DGM- Legal Contracts"
  },
  {
   "reason": "key",
@@ -971,6 +1006,13 @@
   "company": "Stripe",
   "source": "Greenhouse",
   "dup_of": "SDC Recruiter"
+ },
+ {
+  "reason": "key",
+  "title": "Account Manager",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Account Manager"
  },
  {
   "reason": "key",
@@ -1352,6 +1394,13 @@
  },
  {
   "reason": "key",
+  "title": "Visa Expert - CREW Captain",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Visa Expert - CREW Captain"
+ },
+ {
+  "reason": "key",
   "title": "Product Manager II",
   "company": "Zeta",
   "source": "Lever",
@@ -1363,13 +1412,6 @@
   "company": "Zinnia",
   "source": "Greenhouse",
   "dup_of": "Compliance Specialist"
- },
- {
-  "reason": "key",
-  "title": "HR Business Partner - Operations Functions",
-  "company": "Zinnia",
-  "source": "Greenhouse",
-  "dup_of": "HR Business Partner - Operations Functions"
  },
  {
   "reason": "key",
@@ -1422,10 +1464,10 @@
  },
  {
   "reason": "key",
-  "title": "Sr. Staff Software Development Engineer",
+  "title": "Staff Software Development Engineer",
   "company": "Zscaler",
   "source": "Greenhouse",
-  "dup_of": "Sr. Staff Software Development Engineer"
+  "dup_of": "Staff Software Development Engineer"
  },
  {
   "reason": "key",
@@ -1512,39 +1554,18 @@
   "dup_of": "ADMISSION COUNSELOR -BANGALORE"
  },
  {
-  "reason": "url",
-  "title": "Business Development Executive",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/E0A805A13F"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/E0A805A13F"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/E0A805A13F"
- },
- {
   "reason": "key",
-  "title": "Business Development Executive",
+  "title": "Admission Counselor- Work from home",
   "company": "apna",
   "source": "Workable",
-  "dup_of": "Business Development Executive"
+  "dup_of": "Admission Counselor- Work From Home"
  },
  {
-  "reason": "key",
+  "reason": "url",
   "title": "Business Development Executive",
   "company": "apna",
   "source": "Workable",
-  "dup_of": "Business Development Executive"
+  "dup_of": "https://apply.workable.com/j/0A97411D9E"
  },
  {
   "reason": "url",
@@ -1573,27 +1594,6 @@
   "company": "apna",
   "source": "Workable",
   "dup_of": "https://apply.workable.com/j/5EC345E3A9"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive (B2B-Field Sales) South",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/A2D035237A"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive (B2B-Field Sales) South",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/A2D035237A"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive (B2B-Field Sales) South",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/A2D035237A"
  },
  {
   "reason": "url",
@@ -1660,13 +1660,6 @@
  },
  {
   "reason": "url",
-  "title": "Business Development Executive - Fresher",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/78FA4EC945"
- },
- {
-  "reason": "url",
   "title": "Business Development Manager",
   "company": "apna",
   "source": "Workable",
@@ -1692,13 +1685,6 @@
   "company": "apna",
   "source": "Workable",
   "dup_of": "https://apply.workable.com/j/0F7244E46F"
- },
- {
-  "reason": "key",
-  "title": "Business Development Manager - Enterprise | Consultant POD | Hyderabad",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "Business Development Manager - Enterprise | Consultant POD | Hyderabad"
  },
  {
   "reason": "url",
@@ -1755,12 +1741,5 @@
   "company": "apna",
   "source": "Workable",
   "dup_of": "Inside Sales Associate - Apna - Work From Office"
- },
- {
-  "reason": "key",
-  "title": "Inside Sales Associate - Apna -Work From Office",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "Inside Sales Associate - Apna -Work From Office"
  }
 ]
