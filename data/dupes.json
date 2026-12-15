@@ -36,20 +36,6 @@
  },
  {
   "reason": "key",
-  "title": "Application Engineering ADAS",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Application Engineering ADAS"
- },
- {
-  "reason": "key",
-  "title": "Application Engineering ADAS",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Application Engineering ADAS"
- },
- {
-  "reason": "key",
   "title": "Associate project Manager",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -57,10 +43,17 @@
  },
  {
   "reason": "key",
-  "title": "Calibration Engineer - Gasoline at Pune",
+  "title": "CSW Integration Specialist",
   "company": "Bosch",
   "source": "SmartRecruiters",
-  "dup_of": "Calibration Engineer - Gasoline at Pune"
+  "dup_of": "CSW Integration Specialist"
+ },
+ {
+  "reason": "key",
+  "title": "CSW Integration Specialist",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "CSW Integration Specialist"
  },
  {
   "reason": "key",
@@ -92,13 +85,6 @@
  },
  {
   "reason": "key",
-  "title": "Deputy Manager_eAxle System Architect",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Deputy Manager_eAxle System Architect"
- },
- {
-  "reason": "key",
   "title": "Developer : C++/ADAS",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -106,10 +92,31 @@
  },
  {
   "reason": "key",
-  "title": "Embedded SW Developer",
+  "title": "Devops - CI/CD Engineer",
   "company": "Bosch",
   "source": "SmartRecruiters",
-  "dup_of": "Embedded SW Developer"
+  "dup_of": "Devops - CI/CD Engineer"
+ },
+ {
+  "reason": "key",
+  "title": "Devops - CI/CD Engineer",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Devops - CI/CD Engineer"
+ },
+ {
+  "reason": "key",
+  "title": "Devops - CI/CD Engineer",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Devops - CI/CD Engineer"
+ },
+ {
+  "reason": "key",
+  "title": "Devops - CI/CD Engineer",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Devops - CI/CD Engineer"
  },
  {
   "reason": "key",
@@ -145,20 +152,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "GenAI/Agentic AI specialists"
- },
- {
-  "reason": "key",
-  "title": "Generative AI & Agent Systems Engineer",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Generative AI & Agent Systems Engineer"
- },
- {
-  "reason": "key",
-  "title": "Generative AI & Agent Systems Engineer",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Generative AI & Agent Systems Engineer"
  },
  {
   "reason": "key",
@@ -204,13 +197,6 @@
  },
  {
   "reason": "key",
-  "title": "Java Full Stack with Java & Angular",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Java Full Stack with Java & Angular"
- },
- {
-  "reason": "key",
   "title": "Linux kernel developer_BSH",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -225,17 +211,38 @@
  },
  {
   "reason": "key",
-  "title": "Manual & Automation Testing",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Manual & Automation Testing"
- },
- {
-  "reason": "key",
   "title": "Microsoft Fabric Platform Administrator",
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Microsoft Fabric Platform Administrator"
+ },
+ {
+  "reason": "key",
+  "title": "PLC Automation Engineer-ECF2",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "PLC Automation Engineer-ECF2"
+ },
+ {
+  "reason": "key",
+  "title": "PLC Automation Engineer-ECF2",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "PLC Automation Engineer-ECF2"
+ },
+ {
+  "reason": "key",
+  "title": "PLC Automation Engineer-ECF2",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "PLC Automation Engineer-ECF2"
+ },
+ {
+  "reason": "key",
+  "title": "PLC Automation Engineer-ECF2",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "PLC Automation Engineer-ECF2"
  },
  {
   "reason": "key",
@@ -421,13 +428,6 @@
  },
  {
   "reason": "key",
-  "title": "Sr MATLAB ASW Developer -EDC3",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Sr MATLAB ASW Developer -EDC3"
- },
- {
-  "reason": "key",
   "title": "Sr. Embedded SW developer ORC2-EDC3",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -460,20 +460,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Sr.Data Engineer"
- },
- {
-  "reason": "key",
-  "title": "System Requirement Engineer",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "System Requirement Engineer"
- },
- {
-  "reason": "key",
-  "title": "System Requirement Engineer",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "System Requirement Engineer"
  },
  {
   "reason": "key",
@@ -512,24 +498,10 @@
  },
  {
   "reason": "key",
-  "title": "VM Brakes - ASW Algorithm Software Developer [Indian OEM]-",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "VM Brakes - ASW Algorithm Software Developer [Indian OEM]-"
- },
- {
-  "reason": "key",
   "title": "VM Brakes BSW CAN Developer [Indian OEM]",
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "VM Brakes BSW CAN Developer [Indian OEM]"
- },
- {
-  "reason": "key",
-  "title": "Vehicle Diagnostic Content Author",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Vehicle Diagnostic Content Author"
  },
  {
   "reason": "key",
@@ -883,20 +855,6 @@
  },
  {
   "reason": "key",
-  "title": "Member of Technical Staff - FlashArray",
-  "company": "Pure Storage",
-  "source": "Greenhouse",
-  "dup_of": "Member of Technical Staff - FlashArray"
- },
- {
-  "reason": "key",
-  "title": "Member of Technical Staff - FlashArray ",
-  "company": "Pure Storage",
-  "source": "Greenhouse",
-  "dup_of": "Member of Technical Staff - FlashArray"
- },
- {
-  "reason": "key",
   "title": "Member of Technical Staff, FA Files",
   "company": "Pure Storage",
   "source": "Greenhouse",
@@ -1149,31 +1107,31 @@
  },
  {
   "reason": "key",
-  "title": "Account Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Account Manager"
- },
- {
-  "reason": "key",
-  "title": "Account Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Account Manager"
- },
- {
-  "reason": "key",
-  "title": "Account Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Account Manager"
- },
- {
-  "reason": "key",
   "title": "Account Manager ",
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Account Manager"
+ },
+ {
+  "reason": "key",
+  "title": "Assistant Manager- CX & Ops",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Assistant Manager - CX & Ops"
+ },
+ {
+  "reason": "key",
+  "title": "Associate Account Manager",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Associate Account Manager"
+ },
+ {
+  "reason": "key",
+  "title": "Associate Account Manager",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Associate Account Manager"
  },
  {
   "reason": "key",
@@ -1188,6 +1146,13 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Associate Account Manager"
+ },
+ {
+  "reason": "key",
+  "title": "Captain 2",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Captain 2"
  },
  {
   "reason": "key",
@@ -1233,10 +1198,10 @@
  },
  {
   "reason": "key",
-  "title": "Growth Manager I",
+  "title": "Growth Manager II",
   "company": "Swiggy",
   "source": "SmartRecruiters",
-  "dup_of": "Growth Manager I"
+  "dup_of": "Growth Manager II"
  },
  {
   "reason": "key",
@@ -1275,10 +1240,10 @@
  },
  {
   "reason": "key",
-  "title": "Sales Manager",
+  "title": "Lead - Inventory Management",
   "company": "Swiggy",
   "source": "SmartRecruiters",
-  "dup_of": "Sales Manager"
+  "dup_of": "Lead - Inventory Management"
  },
  {
   "reason": "key",
@@ -1296,7 +1261,7 @@
  },
  {
   "reason": "key",
-  "title": "Sales Manager ",
+  "title": "Sales Manager",
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Sales Manager"
@@ -1328,34 +1293,6 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Sales Manager I"
- },
- {
-  "reason": "key",
-  "title": "Sales Manager I",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Sales Manager I"
- },
- {
-  "reason": "key",
-  "title": "Sales Manager I",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Sales Manager I"
- },
- {
-  "reason": "key",
-  "title": "Sales Manager II",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Sales Manager II"
- },
- {
-  "reason": "key",
-  "title": "Sales Manager II",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Sales Manager II"
  },
  {
   "reason": "key",
@@ -1370,13 +1307,6 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Senior Account Manager"
- },
- {
-  "reason": "key",
-  "title": "Senior Executive - RBP",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Executive - RBP"
  },
  {
   "reason": "key",
