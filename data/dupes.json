@@ -281,13 +281,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior Business Accountant- Cash and Bank",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Business Accountant- Cash and Bank"
- },
- {
-  "reason": "key",
   "title": "Senior Data Scientist – AI, Data Engineering & Intelligent Automation",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -376,13 +369,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Senior Python Developer_EDC3"
- },
- {
-  "reason": "key",
-  "title": "Senior System Test Engineer",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior System Test Engineer"
  },
  {
   "reason": "key",
@@ -547,13 +533,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior Software Engineer",
-  "company": "Experian",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Software Engineer"
- },
- {
-  "reason": "key",
   "title": "Senior Associate - Deal Desk",
   "company": "InMobi",
   "source": "Greenhouse",
@@ -575,13 +554,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior Data Analyst",
-  "company": "MongoDB",
-  "source": "Greenhouse",
-  "dup_of": "Senior Data Analyst"
- },
- {
-  "reason": "key",
   "title": "Senior Software Engineer",
   "company": "MongoDB",
   "source": "Greenhouse",
@@ -593,6 +565,13 @@
   "company": "MongoDB",
   "source": "Greenhouse",
   "dup_of": "Software Engineer 3"
+ },
+ {
+  "reason": "key",
+  "title": "Solutions Architect",
+  "company": "MongoDB",
+  "source": "Greenhouse",
+  "dup_of": "Solutions Architect"
  },
  {
   "reason": "key",
@@ -642,6 +621,13 @@
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
   "dup_of": "Lead Data Scientist"
+ },
+ {
+  "reason": "key",
+  "title": "Manager, Engineering",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Manager, Engineering"
  },
  {
   "reason": "key",
@@ -817,6 +803,13 @@
   "company": "Okta",
   "source": "Greenhouse",
   "dup_of": "Staff Software Engineer"
+ },
+ {
+  "reason": "key",
+  "title": "Staff Software Engineer - Windows",
+  "company": "Okta",
+  "source": "Greenhouse",
+  "dup_of": "Staff Software Engineer - Windows"
  },
  {
   "reason": "key",
@@ -1303,13 +1296,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior Account manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Account Manager"
- },
- {
-  "reason": "key",
   "title": "Senior Executive - RBP",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1324,7 +1310,7 @@
  },
  {
   "reason": "key",
-  "title": "Visa Expert - CREW Captain",
+  "title": "Visa Expert - CREW Captain ",
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Visa Expert - CREW Captain"
@@ -1636,13 +1622,6 @@
   "company": "apna",
   "source": "Workable",
   "dup_of": "Business Development Manager- Field Sales"
- },
- {
-  "reason": "key",
-  "title": "Enterprise Sales Manager | Gurgaon",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "Enterprise Sales Manager - Gurgaon"
  },
  {
   "reason": "key",
