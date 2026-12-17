@@ -64,13 +64,6 @@
  },
  {
   "reason": "key",
-  "title": "D365 F&O SCM Consultant",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "D365 F&O SCM Consultant"
- },
- {
-  "reason": "key",
   "title": "D365 F&O Technical Consultant",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -197,6 +190,13 @@
  },
  {
   "reason": "key",
+  "title": "Java Full Stack with Java & Angular",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Java Full Stack with Java & Angular"
+ },
+ {
+  "reason": "key",
   "title": "Linux kernel developer_BSH",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -208,6 +208,20 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "MES Application Engineer-ECF2"
+ },
+ {
+  "reason": "key",
+  "title": "Manual & Automation Testing",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Manual & Automation Testing"
+ },
+ {
+  "reason": "key",
+  "title": "Mech Design Engineer (Specialist)- Machine Building, Station Design & Industrial Conveyors",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Mech Design Engineer (Specialist)- Machine Building, Station Design & Industrial Conveyors"
  },
  {
   "reason": "key",
@@ -372,13 +386,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior TypeScript Developer_EDC3",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior TypeScript Developer_EDC3"
- },
- {
-  "reason": "key",
   "title": "ServiceNow Automation Developer",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -411,20 +418,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Software Engineer_Full_Stack"
- },
- {
-  "reason": "key",
-  "title": "Sr. Embedded SW developer ORC2-EDC3",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Sr. Embedded SW developer ORC2-EDC3"
- },
- {
-  "reason": "key",
-  "title": "Sr. Embedded SW developer ORC2-EDC3",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Sr. Embedded SW developer ORC2-EDC3"
  },
  {
   "reason": "key",
@@ -530,13 +523,6 @@
   "company": "Experian",
   "source": "SmartRecruiters",
   "dup_of": "Senior Data Protection Engineer"
- },
- {
-  "reason": "key",
-  "title": "Senior Associate - Deal Desk",
-  "company": "InMobi",
-  "source": "Greenhouse",
-  "dup_of": "Senior Associate - Deal Desk"
  },
  {
   "reason": "key",
@@ -845,6 +831,13 @@
   "company": "Pure Storage",
   "source": "Greenhouse",
   "dup_of": "Engineering Manager - Flash Array"
+ },
+ {
+  "reason": "key",
+  "title": "Member of Technical Staff - Flash Array (Files)",
+  "company": "Pure Storage",
+  "source": "Greenhouse",
+  "dup_of": "Member of Technical Staff - Flash Array (Files)"
  },
  {
   "reason": "key",
@@ -1167,6 +1160,13 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Growth Manager"
+ },
+ {
+  "reason": "key",
+  "title": "Growth Manager I",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Growth Manager I"
  },
  {
   "reason": "key",
