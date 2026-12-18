@@ -197,6 +197,13 @@
  },
  {
   "reason": "key",
+  "title": "Java Full Stack with Java & Angular",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Java Full Stack with Java & Angular"
+ },
+ {
+  "reason": "key",
   "title": "Linux kernel developer_BSH",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -610,13 +617,6 @@
  },
  {
   "reason": "key",
-  "title": "Manager, Engineering",
-  "company": "NielsenIQ",
-  "source": "SmartRecruiters",
-  "dup_of": "Manager, Engineering"
- },
- {
-  "reason": "key",
   "title": "Research Analyst",
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
@@ -705,13 +705,6 @@
   "company": "Okta",
   "source": "Greenhouse",
   "dup_of": "Principal Software Engineer"
- },
- {
-  "reason": "key",
-  "title": "Senior Site Reliability Engineer",
-  "company": "Okta",
-  "source": "Greenhouse",
-  "dup_of": "Senior Site Reliability Engineer"
  },
  {
   "reason": "key",
@@ -834,6 +827,13 @@
  },
  {
   "reason": "key",
+  "title": "Member of Technical Staff ",
+  "company": "Pure Storage",
+  "source": "Greenhouse",
+  "dup_of": "Member of Technical Staff"
+ },
+ {
+  "reason": "key",
   "title": "Member of Technical Staff - Flash Array (Files)",
   "company": "Pure Storage",
   "source": "Greenhouse",
@@ -852,6 +852,13 @@
   "company": "Pure Storage",
   "source": "Greenhouse",
   "dup_of": "Member Of Technical Staff, FA Files"
+ },
+ {
+  "reason": "key",
+  "title": "Member of Technical Staff, Flash Blade (File Protocols) ",
+  "company": "Pure Storage",
+  "source": "Greenhouse",
+  "dup_of": "Member of Technical Staff, Flash Blade (File Protocols)"
  },
  {
   "reason": "key",
@@ -950,6 +957,13 @@
   "company": "Stripe",
   "source": "Greenhouse",
   "dup_of": "SDC Recruiter"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Product Manager I",
+  "company": "Sumo Logic",
+  "source": "Greenhouse",
+  "dup_of": "Senior Product Manager I"
  },
  {
   "reason": "key",
@@ -1191,24 +1205,10 @@
  },
  {
   "reason": "key",
-  "title": "Growth Manager II",
+  "title": "Growth Manager I",
   "company": "Swiggy",
   "source": "SmartRecruiters",
-  "dup_of": "Growth Manager II"
- },
- {
-  "reason": "key",
-  "title": "Growth Manager II",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Growth Manager II"
- },
- {
-  "reason": "key",
-  "title": "Growth Manager II",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Growth Manager II"
+  "dup_of": "Growth Manager I"
  },
  {
   "reason": "key",
@@ -1233,13 +1233,6 @@
  },
  {
   "reason": "key",
-  "title": "Lead - Inventory Management",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Lead - Inventory Management"
- },
- {
-  "reason": "key",
   "title": "Sales Manager",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1279,20 +1272,6 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Sales Manager I"
- },
- {
-  "reason": "key",
-  "title": "Sales Manager I",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Sales Manager I"
- },
- {
-  "reason": "key",
-  "title": "Sales Manager II",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Sales Manager II"
  },
  {
   "reason": "key",
@@ -1477,172 +1456,11 @@
   "dup_of": "Admission Counselor- Work From Home"
  },
  {
-  "reason": "url",
-  "title": "Business Development Executive",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/0A97411D9E"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/4ECA18AE97"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/4ECA18AE97"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive (B2B-Field Sales) North",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/5EC345E3A9"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive (B2B-Field Sales) North",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/5EC345E3A9"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive (B2B-Field Sales) West",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/0696950715"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive (B2B-Field Sales) West",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/0696950715"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive (B2B-Field Sales) West",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/0696950715"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive - Fresher",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/F3523C51BC"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive - Fresher",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/F3523C51BC"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive - Fresher",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/F3523C51BC"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive - Fresher",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/F3523C51BC"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive - Fresher",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/F3523C51BC"
- },
- {
-  "reason": "url",
-  "title": "Business Development Executive - Fresher",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/510F8DFBF4"
- },
- {
-  "reason": "url",
-  "title": "Business Development Manager",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/FD7CAC075D"
- },
- {
-  "reason": "url",
-  "title": "Business Development Manager",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/FD7CAC075D"
- },
- {
-  "reason": "key",
-  "title": "Business Development Manager - Enterprise | Consultant POD | Bangalore",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "Business Development Manager - Enterprise | Consultant POD | Bangalore"
- },
- {
-  "reason": "url",
-  "title": "Business Development Manager - Enterprise | Consultant POD | Bangalore",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/0F7244E46F"
- },
- {
-  "reason": "url",
-  "title": "Business Development Manager- Field Sales",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/403A5E1B74"
- },
- {
-  "reason": "url",
-  "title": "Business Development Manager- Field Sales",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "https://apply.workable.com/j/403A5E1B74"
- },
- {
-  "reason": "key",
-  "title": "Business Development Manager- Field Sales",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "Business Development Manager- Field Sales"
- },
- {
   "reason": "key",
   "title": "Full Stack Software Developer",
   "company": "apna",
   "source": "Workable",
   "dup_of": "Full Stack Software Developer"
- },
- {
-  "reason": "key",
-  "title": "Inside Sales Associate - Apna - Work From Office",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "Inside Sales Associate - Apna - Work From Office"
- },
- {
-  "reason": "key",
-  "title": "Inside Sales Associate - Apna - Work From Office",
-  "company": "apna",
-  "source": "Workable",
-  "dup_of": "Inside Sales Associate - Apna - Work From Office"
  },
  {
   "reason": "key",
