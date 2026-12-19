@@ -225,13 +225,6 @@
  },
  {
   "reason": "key",
-  "title": "Mech Design Engineer (Specialist)- Machine Building, Station Design & Industrial Conveyors",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Mech Design Engineer (Specialist)- Machine Building, Station Design & Industrial Conveyors"
- },
- {
-  "reason": "key",
   "title": "Microsoft Fabric Platform Administrator",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -673,13 +666,6 @@
  },
  {
   "reason": "key",
-  "title": "Manager, Site Reliability Engineer",
-  "company": "Okta",
-  "source": "Greenhouse",
-  "dup_of": "Manager, Site Reliability Engineer"
- },
- {
-  "reason": "key",
   "title": "Principal Software Engineer",
   "company": "Okta",
   "source": "Greenhouse",
@@ -841,6 +827,13 @@
  },
  {
   "reason": "key",
+  "title": "Member of Technical Staff - Flash Array (Files)",
+  "company": "Pure Storage",
+  "source": "Greenhouse",
+  "dup_of": "Member of Technical Staff - Flash Array (Files)"
+ },
+ {
+  "reason": "key",
   "title": "Member of Technical Staff, FA Files",
   "company": "Pure Storage",
   "source": "Greenhouse",
@@ -894,6 +887,13 @@
   "company": "Pure Storage",
   "source": "Greenhouse",
   "dup_of": "Member of Technical Staff, Backend (Product Security) "
+ },
+ {
+  "reason": "key",
+  "title": "SDET, Portworx ",
+  "company": "Pure Storage",
+  "source": "Greenhouse",
+  "dup_of": "SDET, Portworx"
  },
  {
   "reason": "key",
@@ -957,13 +957,6 @@
   "company": "Stripe",
   "source": "Greenhouse",
   "dup_of": "SDC Recruiter"
- },
- {
-  "reason": "key",
-  "title": "Senior Product Manager I",
-  "company": "Sumo Logic",
-  "source": "Greenhouse",
-  "dup_of": "Senior Product Manager I"
  },
  {
   "reason": "key",
