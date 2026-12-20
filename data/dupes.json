@@ -715,6 +715,13 @@
  },
  {
   "reason": "key",
+  "title": "Senior software engineer",
+  "company": "Okta",
+  "source": "Greenhouse",
+  "dup_of": "Senior Software Engineer"
+ },
+ {
+  "reason": "key",
   "title": "Staff Software Engineer",
   "company": "Okta",
   "source": "Greenhouse",
