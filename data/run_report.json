@@ -1,35 +1,35 @@
 {
- "at": "2026-12-20T05:26:31.081869+00:00",
+ "at": "2026-12-21T05:59:17.650608+00:00",
  "sources": {
   "greenhouse:databricks": {
    "ok": true,
    "total": 745,
-   "india": 48
+   "india": 47
   },
   "greenhouse:okta": {
    "ok": true,
    "total": 331,
-   "india": 94
+   "india": 95
   },
   "greenhouse:zscaler": {
    "ok": true,
-   "total": 344,
-   "india": 80
+   "total": 341,
+   "india": 79
   },
   "greenhouse:mongodb": {
    "ok": true,
-   "total": 455,
+   "total": 453,
    "india": 88
   },
   "greenhouse:purestorage": {
    "ok": true,
-   "total": 468,
-   "india": 71
+   "total": 470,
+   "india": 72
   },
   "greenhouse:stripe": {
    "ok": true,
-   "total": 741,
-   "india": 50
+   "total": 738,
+   "india": 49
   },
   "greenhouse:inmobi": {
    "ok": true,
@@ -53,7 +53,7 @@
   },
   "greenhouse:toast": {
    "ok": true,
-   "total": 306,
+   "total": 307,
    "india": 11
   },
   "greenhouse:elastic": {
@@ -83,13 +83,13 @@
   },
   "lever:paytm": {
    "ok": true,
-   "total": 188,
-   "india": 170
+   "total": 189,
+   "india": 171
   },
   "lever:meesho": {
    "ok": true,
-   "total": 64,
-   "india": 64
+   "total": 63,
+   "india": 63
   },
   "lever:hevodata": {
    "ok": true,
@@ -113,13 +113,13 @@
   },
   "lever:cred": {
    "ok": true,
-   "total": 14,
+   "total": 16,
    "india": 13
   },
   "smartrecruiters:Swiggy": {
    "ok": true,
-   "total": 136,
-   "india": 136
+   "total": 133,
+   "india": 133
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -158,13 +158,13 @@
   },
   "greenhouse:zinnia": {
    "ok": true,
-   "total": 22,
-   "india": 10
+   "total": 21,
+   "india": 9
   },
   "greenhouse:pubmatic": {
    "ok": true,
-   "total": 78,
-   "india": 25
+   "total": 79,
+   "india": 26
   },
   "adzuna": {
    "ok": true,
@@ -174,19 +174,19 @@
   }
  },
  "tagging": {
-  "total": 684,
+  "total": 679,
   "cache_hits": 0,
   "llm_tagged": 0,
-  "fallback": 684,
+  "fallback": 679,
   "batch_retries": 0,
   "llm_status": "no API key (set ANTHROPIC_API_KEY or GEMINI_API_KEY)",
   "model": null,
-  "senior_title_dropped": 1003,
+  "senior_title_dropped": 998,
   "placeholder_dropped": 1
  },
- "entry_level": 684,
+ "entry_level": 679,
  "intern_or_fresher": 101,
- "published": 684,
+ "published": 679,
  "carried_over": 0,
  "failing_sources": {},
  "guard": null
