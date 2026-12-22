@@ -148,34 +148,6 @@
  },
  {
   "reason": "key",
-  "title": "Devops - CI/CD Engineer",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Devops - CI/CD Engineer"
- },
- {
-  "reason": "key",
-  "title": "Devops - CI/CD Engineer",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Devops - CI/CD Engineer"
- },
- {
-  "reason": "key",
-  "title": "Devops - CI/CD Engineer",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Devops - CI/CD Engineer"
- },
- {
-  "reason": "key",
-  "title": "Devops - CI/CD Engineer",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Devops - CI/CD Engineer"
- },
- {
-  "reason": "key",
   "title": "Embedded_C++ Developer_EBH",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -228,14 +200,21 @@
   "title": "IN_Bosch Rexroth India_Engineer / Executive_Design",
   "company": "Bosch",
   "source": "SmartRecruiters",
-  "dup_of": "IN_Bosch Rexroth India_Engineer / Executive_Design"
+  "dup_of": "IN_Bosch Rexroth India_Engineer / Executive – Design"
  },
  {
   "reason": "key",
   "title": "IN_Bosch Rexroth India_Engineer / Executive_Design",
   "company": "Bosch",
   "source": "SmartRecruiters",
-  "dup_of": "IN_Bosch Rexroth India_Engineer / Executive_Design"
+  "dup_of": "IN_Bosch Rexroth India_Engineer / Executive – Design"
+ },
+ {
+  "reason": "key",
+  "title": "IN_Bosch Rexroth India_Engineer / Executive_Design",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "IN_Bosch Rexroth India_Engineer / Executive – Design"
  },
  {
   "reason": "key",
@@ -526,6 +505,20 @@
  },
  {
   "reason": "key",
+  "title": "eAxle validation engineer",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "eAxle validation engineer"
+ },
+ {
+  "reason": "key",
+  "title": "eAxle validation engineer",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "eAxle validation engineer"
+ },
+ {
+  "reason": "key",
   "title": "Deployment Strategist",
   "company": "Databricks",
   "source": "Greenhouse",
@@ -547,17 +540,17 @@
  },
  {
   "reason": "key",
-  "title": "Product Manager",
-  "company": "Experian",
-  "source": "SmartRecruiters",
-  "dup_of": "Product Manager"
- },
- {
-  "reason": "key",
   "title": "Senior Data Protection Engineer",
   "company": "Experian",
   "source": "SmartRecruiters",
   "dup_of": "Senior Data Protection Engineer"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Software Engineer",
+  "company": "Experian",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Software Engineer"
  },
  {
   "reason": "key",
@@ -617,13 +610,6 @@
  },
  {
   "reason": "key",
-  "title": "Staff Engineer",
-  "company": "MongoDB",
-  "source": "Greenhouse",
-  "dup_of": "Staff Engineer"
- },
- {
-  "reason": "key",
   "title": "Technical Services Engineer",
   "company": "MongoDB",
   "source": "Greenhouse",
@@ -635,13 +621,6 @@
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
   "dup_of": "Lead Data Scientist"
- },
- {
-  "reason": "key",
-  "title": "Research Analyst",
-  "company": "NielsenIQ",
-  "source": "SmartRecruiters",
-  "dup_of": "Research Analyst"
  },
  {
   "reason": "key",
@@ -722,17 +701,10 @@
  },
  {
   "reason": "key",
-  "title": "Principal Software Engineer ",
+  "title": "Senior Software Engineer",
   "company": "Okta",
   "source": "Greenhouse",
-  "dup_of": "Principal Software Engineer"
- },
- {
-  "reason": "key",
-  "title": "Senior Site Reliability Engineer",
-  "company": "Okta",
-  "source": "Greenhouse",
-  "dup_of": "Senior Site Reliability Engineer"
+  "dup_of": "Senior Software Engineer"
  },
  {
   "reason": "key",
@@ -820,6 +792,13 @@
  },
  {
   "reason": "key",
+  "title": "Staff Software Engineer, Security Engineering",
+  "company": "Okta",
+  "source": "Greenhouse",
+  "dup_of": "Staff Software Engineer, Security Engineering"
+ },
+ {
+  "reason": "key",
   "title": "Staff Software Engineer, Windows",
   "company": "Okta",
   "source": "Greenhouse",
@@ -869,20 +848,6 @@
  },
  {
   "reason": "key",
-  "title": "Member of Technical Staff - Flash Array (Files)",
-  "company": "Pure Storage",
-  "source": "Greenhouse",
-  "dup_of": "Member of Technical Staff - Flash Array (Files)"
- },
- {
-  "reason": "key",
-  "title": "Member of Technical Staff - FlashArray ",
-  "company": "Pure Storage",
-  "source": "Greenhouse",
-  "dup_of": "Member Of Technical Staff, FlashArray"
- },
- {
-  "reason": "key",
   "title": "Member of Technical Staff, FA Files",
   "company": "Pure Storage",
   "source": "Greenhouse",
@@ -929,6 +894,13 @@
   "company": "Pure Storage",
   "source": "Greenhouse",
   "dup_of": "Member of Technical Staff, Kernel"
+ },
+ {
+  "reason": "key",
+  "title": "Member of Technical Staff- Quality Engineer",
+  "company": "Pure Storage",
+  "source": "Greenhouse",
+  "dup_of": "Member of Technical Staff - Quality engineer "
  },
  {
   "reason": "key",
@@ -1006,6 +978,20 @@
   "company": "Stripe",
   "source": "Greenhouse",
   "dup_of": "SDC Recruiter"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Product Manager I",
+  "company": "Sumo Logic",
+  "source": "Greenhouse",
+  "dup_of": "Senior Product Manager I"
+ },
+ {
+  "reason": "key",
+  "title": "Account Manager",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Account Manager"
  },
  {
   "reason": "key",
@@ -1202,6 +1188,13 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Captain 2"
+ },
+ {
+  "reason": "key",
+  "title": "Growth Manager",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Growth Manager"
  },
  {
   "reason": "key",
