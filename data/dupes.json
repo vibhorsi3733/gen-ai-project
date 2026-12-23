@@ -232,6 +232,20 @@
  },
  {
   "reason": "key",
+  "title": "Java Full Stack with Java & Angular",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Java Full Stack with Java & Angular"
+ },
+ {
+  "reason": "key",
+  "title": "Java Full Stack with Java & Angular",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Java Full Stack with Java & Angular"
+ },
+ {
+  "reason": "key",
   "title": "Linux kernel developer_BSH",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -243,6 +257,13 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "MES Application Engineer-ECF2"
+ },
+ {
+  "reason": "key",
+  "title": "Manual & Automation Testing",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Manual & Automation Testing"
  },
  {
   "reason": "key",
@@ -323,13 +344,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior Data Scientist – AI, Data Engineering & Intelligent Automation",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Data Scientist – AI, Data Engineering & Intelligent Automation"
- },
- {
-  "reason": "key",
   "title": "Senior Design Engineer - ECU Mechanics",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -369,13 +383,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Senior Engineer - Data Modelling and Data Backend"
- },
- {
-  "reason": "key",
-  "title": "Senior Engineer_eAxle lab Technician",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Engineer_eAxle lab Technician"
  },
  {
   "reason": "key",
@@ -477,13 +484,6 @@
  },
  {
   "reason": "key",
-  "title": "System Requirement Engineer",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "System Requirement Engineer"
- },
- {
-  "reason": "key",
   "title": "Technical Project Manager-AI",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -568,17 +568,17 @@
  },
  {
   "reason": "key",
+  "title": "Senior Data Analyst",
+  "company": "MongoDB",
+  "source": "Greenhouse",
+  "dup_of": "Senior Data Analyst"
+ },
+ {
+  "reason": "key",
   "title": "Senior Software Engineer",
   "company": "MongoDB",
   "source": "Greenhouse",
   "dup_of": "Senior Software Engineer"
- },
- {
-  "reason": "key",
-  "title": "Software Engineer 3",
-  "company": "MongoDB",
-  "source": "Greenhouse",
-  "dup_of": "Software Engineer 3"
  },
  {
   "reason": "key",
@@ -628,13 +628,6 @@
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
   "dup_of": "Research Associate"
- },
- {
-  "reason": "key",
-  "title": "Senior Research Analyst",
-  "company": "NielsenIQ",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Research Analyst"
  },
  {
   "reason": "key",
@@ -884,13 +877,6 @@
  {
   "reason": "key",
   "title": "Member of Technical Staff, Kernel",
-  "company": "Pure Storage",
-  "source": "Greenhouse",
-  "dup_of": "Member of Technical Staff, Kernel"
- },
- {
-  "reason": "key",
-  "title": "Member of Technical Staff, Kernel ",
   "company": "Pure Storage",
   "source": "Greenhouse",
   "dup_of": "Member of Technical Staff, Kernel"
@@ -1310,17 +1296,17 @@
  },
  {
   "reason": "key",
+  "title": "Senior Executive - Creative Producer ",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Executive - Creative Producer "
+ },
+ {
+  "reason": "key",
   "title": "Senior Executive - RBP",
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Senior Executive - RBP"
- },
- {
-  "reason": "key",
-  "title": "Tele - Sales",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Tele - Sales"
  },
  {
   "reason": "key",
@@ -1356,13 +1342,6 @@
   "company": "Zscaler",
   "source": "Greenhouse",
   "dup_of": "Professional Services Consultant"
- },
- {
-  "reason": "key",
-  "title": "Senior Software Development Engineer",
-  "company": "Zscaler",
-  "source": "Greenhouse",
-  "dup_of": "Senior Software Development Engineer"
  },
  {
   "reason": "key",
