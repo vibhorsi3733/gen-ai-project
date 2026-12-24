@@ -36,6 +36,13 @@
  },
  {
   "reason": "key",
+  "title": "Assistant Manager / Sr. Engineer: System Engineer for DNOx System",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Assistant Manager / Sr. Engineer: System Engineer for DNOx System"
+ },
+ {
+  "reason": "key",
   "title": "Associate project Manager",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -120,13 +127,6 @@
  },
  {
   "reason": "key",
-  "title": "Codebeamer Development and Tool Support",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Codebeamer Development and Tool Support"
- },
- {
-  "reason": "key",
   "title": "D365 F&O Technical Consultant",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -145,13 +145,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Developer : C++/ADAS"
- },
- {
-  "reason": "key",
-  "title": "Embedded_C++ Developer_EBH",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Embedded_C++ Developer_EBH"
  },
  {
   "reason": "key",
@@ -225,13 +218,6 @@
  },
  {
   "reason": "key",
-  "title": "IN_RBAI_Maintenance Engineer_Charcon_Mechanical",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "IN_RBAI_Maintenance Engineer_Charcon_Mechanical"
- },
- {
-  "reason": "key",
   "title": "Java Full Stack with Java & Angular",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -243,6 +229,13 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Java Full Stack with Java & Angular"
+ },
+ {
+  "reason": "key",
+  "title": "Lead Hardware Engineer",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Lead Hardware Engineer"
  },
  {
   "reason": "key",
@@ -257,6 +250,13 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "MES Application Engineer-ECF2"
+ },
+ {
+  "reason": "key",
+  "title": "Manual & Automation Testing",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Manual & Automation Testing"
  },
  {
   "reason": "key",
@@ -334,13 +334,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Senior Autosar Architect (Classic + Adaptive)"
- },
- {
-  "reason": "key",
-  "title": "Senior Data Scientist – AI, Data Engineering & Intelligent Automation",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Data Scientist – AI, Data Engineering & Intelligent Automation"
  },
  {
   "reason": "key",
@@ -449,10 +442,10 @@
  },
  {
   "reason": "key",
-  "title": "Sr.Data Engineer",
+  "title": "Software System Designer for ESC control unit of Pneumatic Braking",
   "company": "Bosch",
   "source": "SmartRecruiters",
-  "dup_of": "Sr.Data Engineer"
+  "dup_of": "Software System Designer for ESC control unit of Pneumatic Braking"
  },
  {
   "reason": "key",
@@ -470,17 +463,10 @@
  },
  {
   "reason": "key",
-  "title": "System Requirement Engineer",
+  "title": "System Architect - ADAS",
   "company": "Bosch",
   "source": "SmartRecruiters",
-  "dup_of": "System Requirement Engineer"
- },
- {
-  "reason": "key",
-  "title": "System Requirement Engineer",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "System Requirement Engineer"
+  "dup_of": "System Architect - ADAS"
  },
  {
   "reason": "key",
@@ -530,6 +516,13 @@
   "company": "Databricks",
   "source": "Greenhouse",
   "dup_of": "Senior Staff Software Engineer (Backend)"
+ },
+ {
+  "reason": "key",
+  "title": "Sr. Solutions Architect",
+  "company": "Databricks",
+  "source": "Greenhouse",
+  "dup_of": "Sr. Solutions Architect"
  },
  {
   "reason": "key",
@@ -876,13 +869,6 @@
  },
  {
   "reason": "key",
-  "title": "Member of Technical Staff, Kernel",
-  "company": "Pure Storage",
-  "source": "Greenhouse",
-  "dup_of": "Member of Technical Staff, Kernel"
- },
- {
-  "reason": "key",
   "title": "Member of Technical Staff- Quality Engineer",
   "company": "Pure Storage",
   "source": "Greenhouse",
@@ -908,6 +894,13 @@
   "company": "Pure Storage",
   "source": "Greenhouse",
   "dup_of": "ServiceNow Platform Support"
+ },
+ {
+  "reason": "key",
+  "title": "Product Management Intern",
+  "company": "Rubrik",
+  "source": "Greenhouse",
+  "dup_of": "Product Management Intern"
  },
  {
   "reason": "key",
@@ -1121,6 +1114,13 @@
  },
  {
   "reason": "key",
+  "title": "Assistant Manager - CX & Ops",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Assistant Manager - CX & Ops"
+ },
+ {
+  "reason": "key",
   "title": "Assistant Manager- CX & Ops",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1188,6 +1188,13 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Growth Manager"
+ },
+ {
+  "reason": "key",
+  "title": "Growth Manager I",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Growth Manager I"
  },
  {
   "reason": "key",
@@ -1370,6 +1377,13 @@
   "company": "Zscaler",
   "source": "Greenhouse",
   "dup_of": "Sr. Staff Software Development Engineer"
+ },
+ {
+  "reason": "key",
+  "title": "Sr. Threat Researcher",
+  "company": "Zscaler",
+  "source": "Greenhouse",
+  "dup_of": "Sr. Threat Researcher"
  },
  {
   "reason": "key",
