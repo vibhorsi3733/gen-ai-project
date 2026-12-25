@@ -148,6 +148,13 @@
  },
  {
   "reason": "key",
+  "title": "Embedded_Software_Architect(Cntrl)_ECT",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Embedded_Software_Architect(Cntrl)_ECT"
+ },
+ {
+  "reason": "key",
   "title": "Full Stack with C# & Angular, Pune",
   "company": "Bosch",
   "source": "SmartRecruiters",
@@ -187,6 +194,13 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Hardware Safety Engineer"
+ },
+ {
+  "reason": "key",
+  "title": "Hydraulics Component Design Engineer (Specialist), Mobile Control valve & HMI– DC-MH Project",
+  "company": "Bosch",
+  "source": "SmartRecruiters",
+  "dup_of": "Hydraulics Component Design Engineer (Specialist), Mobile Control valve & HMI– DC-MH Project"
  },
  {
   "reason": "key",
@@ -250,13 +264,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "MES Application Engineer-ECF2"
- },
- {
-  "reason": "key",
-  "title": "Manual & Automation Testing",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Manual & Automation Testing"
  },
  {
   "reason": "key",
@@ -432,13 +439,6 @@
   "company": "Bosch",
   "source": "SmartRecruiters",
   "dup_of": "Software Architect – Cockpit Domain (Aurix / Classic AUTOSAR / Safety & Security)"
- },
- {
-  "reason": "key",
-  "title": "Software Engineer_Full_Stack",
-  "company": "Bosch",
-  "source": "SmartRecruiters",
-  "dup_of": "Software Engineer_Full_Stack"
  },
  {
   "reason": "key",
@@ -708,13 +708,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior software engineer",
-  "company": "Okta",
-  "source": "Greenhouse",
-  "dup_of": "Senior Software Engineer"
- },
- {
-  "reason": "key",
   "title": "Staff Software Engineer",
   "company": "Okta",
   "source": "Greenhouse",
@@ -960,13 +953,6 @@
  },
  {
   "reason": "key",
-  "title": "Senior Product Manager I",
-  "company": "Sumo Logic",
-  "source": "Greenhouse",
-  "dup_of": "Senior Product Manager I"
- },
- {
-  "reason": "key",
   "title": "Account Manager",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1114,20 +1100,6 @@
  },
  {
   "reason": "key",
-  "title": "Assistant Manager - CX & Ops",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Assistant Manager - CX & Ops"
- },
- {
-  "reason": "key",
-  "title": "Assistant Manager- CX & Ops",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Assistant Manager - CX & Ops"
- },
- {
-  "reason": "key",
   "title": "Associate Account Manager",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1153,13 +1125,6 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Associate Account Manager"
- },
- {
-  "reason": "key",
-  "title": "Captain 2",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Captain 2"
  },
  {
   "reason": "key",
@@ -1314,13 +1279,6 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Senior Executive - RBP"
- },
- {
-  "reason": "key",
-  "title": "Visa Expert - CREW Captain ",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Visa Expert - CREW Captain"
  },
  {
   "reason": "key",
