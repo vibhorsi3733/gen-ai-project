@@ -610,6 +610,13 @@
  },
  {
   "reason": "key",
+  "title": "Data Scientist",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Data Scientist"
+ },
+ {
+  "reason": "key",
   "title": "Lead Data Scientist",
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
@@ -950,20 +957,6 @@
   "company": "Stripe",
   "source": "Greenhouse",
   "dup_of": "SDC Recruiter"
- },
- {
-  "reason": "key",
-  "title": "Account Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Account Manager"
- },
- {
-  "reason": "key",
-  "title": "Account Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Account Manager"
  },
  {
   "reason": "key",
