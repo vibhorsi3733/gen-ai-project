@@ -547,20 +547,6 @@
  },
  {
   "reason": "key",
-  "title": "Manager : HR COE",
-  "company": "Meesho",
-  "source": "Lever",
-  "dup_of": "Manager - HR COE"
- },
- {
-  "reason": "key",
-  "title": "Manager HR - COE",
-  "company": "Meesho",
-  "source": "Lever",
-  "dup_of": "Manager - HR COE"
- },
- {
-  "reason": "key",
   "title": "Senior Data Analyst",
   "company": "MongoDB",
   "source": "Greenhouse",
@@ -869,6 +855,13 @@
  },
  {
   "reason": "key",
+  "title": "Member of Technical Staff, Kernel",
+  "company": "Pure Storage",
+  "source": "Greenhouse",
+  "dup_of": "Member of Technical Staff, Kernel"
+ },
+ {
+  "reason": "key",
   "title": "Member of Technical Staff- Quality Engineer",
   "company": "Pure Storage",
   "source": "Greenhouse",
@@ -1135,6 +1128,13 @@
  },
  {
   "reason": "key",
+  "title": "Cluster Manager",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Cluster Manager"
+ },
+ {
+  "reason": "key",
   "title": "Growth Manager",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1254,13 +1254,6 @@
  },
  {
   "reason": "key",
-  "title": "Sales Manager I",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Sales Manager I"
- },
- {
-  "reason": "key",
   "title": "Senior Executive - Creative Producer ",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1300,13 +1293,6 @@
   "company": "Zscaler",
   "source": "Greenhouse",
   "dup_of": "Professional Services Consultant"
- },
- {
-  "reason": "key",
-  "title": "Senior Staff Software Development Engineer",
-  "company": "Zscaler",
-  "source": "Greenhouse",
-  "dup_of": " Senior Staff Software Development Engineer "
  },
  {
   "reason": "key",
