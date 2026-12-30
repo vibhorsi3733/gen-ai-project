@@ -1,30 +1,30 @@
 {
- "at": "2026-12-29T07:30:40.399882+00:00",
+ "at": "2026-12-30T06:56:53.563005+00:00",
  "sources": {
   "greenhouse:databricks": {
    "ok": true,
-   "total": 699,
-   "india": 46
+   "total": 686,
+   "india": 47
   },
   "greenhouse:okta": {
    "ok": true,
-   "total": 308,
+   "total": 309,
    "india": 88
   },
   "greenhouse:zscaler": {
    "ok": true,
-   "total": 309,
-   "india": 73
+   "total": 312,
+   "india": 76
   },
   "greenhouse:mongodb": {
    "ok": true,
-   "total": 436,
-   "india": 86
+   "total": 431,
+   "india": 83
   },
   "greenhouse:purestorage": {
    "ok": true,
-   "total": 455,
-   "india": 62
+   "total": 453,
+   "india": 60
   },
   "greenhouse:stripe": {
    "ok": true,
@@ -49,16 +49,16 @@
   "greenhouse:rubrik": {
    "ok": true,
    "total": 233,
-   "india": 40
+   "india": 39
   },
   "greenhouse:toast": {
    "ok": true,
-   "total": 299,
+   "total": 298,
    "india": 8
   },
   "greenhouse:elastic": {
    "ok": true,
-   "total": 311,
+   "total": 296,
    "india": 8
   },
   "greenhouse:hackerrank": {
@@ -88,8 +88,8 @@
   },
   "lever:meesho": {
    "ok": true,
-   "total": 63,
-   "india": 63
+   "total": 61,
+   "india": 61
   },
   "lever:hevodata": {
    "ok": true,
@@ -113,13 +113,13 @@
   },
   "lever:cred": {
    "ok": true,
-   "total": 15,
-   "india": 12
+   "total": 12,
+   "india": 9
   },
   "smartrecruiters:Swiggy": {
    "ok": true,
-   "total": 118,
-   "india": 118
+   "total": 120,
+   "india": 120
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -138,8 +138,8 @@
   },
   "smartrecruiters:Experian": {
    "ok": true,
-   "total": 40,
-   "india": 40
+   "total": 39,
+   "india": 39
   },
   "workable:apna": {
    "ok": true,
@@ -153,8 +153,8 @@
   },
   "smartrecruiters:NielsenIQ": {
    "ok": true,
-   "total": 67,
-   "india": 67
+   "total": 65,
+   "india": 65
   },
   "greenhouse:zinnia": {
    "ok": true,
@@ -163,8 +163,8 @@
   },
   "greenhouse:pubmatic": {
    "ok": true,
-   "total": 82,
-   "india": 25
+   "total": 84,
+   "india": 26
   },
   "adzuna": {
    "ok": true,
@@ -174,19 +174,19 @@
   }
  },
  "tagging": {
-  "total": 653,
+  "total": 649,
   "cache_hits": 0,
   "llm_tagged": 0,
-  "fallback": 653,
+  "fallback": 649,
   "batch_retries": 0,
   "llm_status": "no API key (set ANTHROPIC_API_KEY or GEMINI_API_KEY)",
   "model": null,
-  "senior_title_dropped": 970,
+  "senior_title_dropped": 969,
   "placeholder_dropped": 1
  },
- "entry_level": 653,
- "intern_or_fresher": 94,
- "published": 653,
+ "entry_level": 649,
+ "intern_or_fresher": 91,
+ "published": 649,
  "carried_over": 0,
  "failing_sources": {},
  "guard": null

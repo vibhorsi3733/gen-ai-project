@@ -624,31 +624,10 @@
  },
  {
   "reason": "key",
-  "title": "Data Scientist",
-  "company": "NielsenIQ",
-  "source": "SmartRecruiters",
-  "dup_of": "Data Scientist"
- },
- {
-  "reason": "key",
   "title": "Lead Data Scientist",
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
   "dup_of": "Lead Data Scientist"
- },
- {
-  "reason": "key",
-  "title": "Research Associate",
-  "company": "NielsenIQ",
-  "source": "SmartRecruiters",
-  "dup_of": "Research Associate"
- },
- {
-  "reason": "key",
-  "title": "Senior Research Executive",
-  "company": "NielsenIQ",
-  "source": "SmartRecruiters",
-  "dup_of": "Senior Research Executive"
  },
  {
   "reason": "key",
@@ -971,13 +950,6 @@
   "company": "Stripe",
   "source": "Greenhouse",
   "dup_of": "SDC Recruiter"
- },
- {
-  "reason": "key",
-  "title": "Account Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Account Manager"
  },
  {
   "reason": "key",
@@ -1454,5 +1426,19 @@
   "company": "apna",
   "source": "Workable",
   "dup_of": "Inside Sales Associate - Apna - Work From Office"
+ },
+ {
+  "reason": "key",
+  "title": "MIS Executive - Arctic Engine",
+  "company": "apna",
+  "source": "Workable",
+  "dup_of": "MIS Executive - Arctic Engine"
+ },
+ {
+  "reason": "key",
+  "title": "Site Acquisition Manager - Arctic Engine",
+  "company": "apna",
+  "source": "Workable",
+  "dup_of": "Site Acquisition Manager - Arctic Engine"
  }
 ]
