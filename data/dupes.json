@@ -631,6 +631,13 @@
  },
  {
   "reason": "key",
+  "title": "Product Manager",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Product Manager"
+ },
+ {
+  "reason": "key",
   "title": "Senior Research Executive",
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
@@ -1121,13 +1128,6 @@
  },
  {
   "reason": "key",
-  "title": "Cluster Manager",
-  "company": "Swiggy",
-  "source": "SmartRecruiters",
-  "dup_of": "Cluster Manager"
- },
- {
-  "reason": "key",
   "title": "Growth Manager",
   "company": "Swiggy",
   "source": "SmartRecruiters",
@@ -1153,6 +1153,13 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Growth Manager"
+ },
+ {
+  "reason": "key",
+  "title": "Growth Manager I",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Growth Manager I"
  },
  {
   "reason": "key",
@@ -1286,6 +1293,13 @@
   "company": "Zscaler",
   "source": "Greenhouse",
   "dup_of": "Professional Services Consultant"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Financial Representative, Order Processing",
+  "company": "Zscaler",
+  "source": "Greenhouse",
+  "dup_of": "Senior Financial Representative, Order Processing"
  },
  {
   "reason": "key",
