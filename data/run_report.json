@@ -1,14 +1,14 @@
 {
- "at": "2026-12-31T06:59:13.081174+00:00",
+ "at": "2027-01-01T07:24:25.294744+00:00",
  "sources": {
   "greenhouse:databricks": {
    "ok": true,
-   "total": 684,
+   "total": 683,
    "india": 47
   },
   "greenhouse:okta": {
    "ok": true,
-   "total": 307,
+   "total": 306,
    "india": 86
   },
   "greenhouse:zscaler": {
@@ -18,7 +18,7 @@
   },
   "greenhouse:mongodb": {
    "ok": true,
-   "total": 430,
+   "total": 426,
    "india": 83
   },
   "greenhouse:purestorage": {
@@ -38,7 +38,7 @@
   },
   "greenhouse:gitlab": {
    "ok": true,
-   "total": 243,
+   "total": 242,
    "india": 18
   },
   "greenhouse:sigmoid": {
@@ -48,17 +48,17 @@
   },
   "greenhouse:rubrik": {
    "ok": true,
-   "total": 235,
+   "total": 239,
    "india": 39
   },
   "greenhouse:toast": {
    "ok": true,
-   "total": 289,
+   "total": 283,
    "india": 9
   },
   "greenhouse:elastic": {
    "ok": true,
-   "total": 295,
+   "total": 293,
    "india": 9
   },
   "greenhouse:hackerrank": {
@@ -83,8 +83,8 @@
   },
   "lever:paytm": {
    "ok": true,
-   "total": 188,
-   "india": 171
+   "total": 189,
+   "india": 172
   },
   "lever:meesho": {
    "ok": true,
@@ -118,8 +118,8 @@
   },
   "smartrecruiters:Swiggy": {
    "ok": true,
-   "total": 122,
-   "india": 122
+   "total": 121,
+   "india": 121
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -143,8 +143,8 @@
   },
   "workable:apna": {
    "ok": true,
-   "total": 76,
-   "india": 76
+   "total": 77,
+   "india": 77
   },
   "ashby:sarvam": {
    "ok": true,
@@ -153,8 +153,8 @@
   },
   "smartrecruiters:NielsenIQ": {
    "ok": true,
-   "total": 64,
-   "india": 64
+   "total": 83,
+   "india": 83
   },
   "greenhouse:zinnia": {
    "ok": true,
@@ -163,7 +163,7 @@
   },
   "greenhouse:pubmatic": {
    "ok": true,
-   "total": 83,
+   "total": 82,
    "india": 26
   },
   "adzuna": {
@@ -174,19 +174,19 @@
   }
  },
  "tagging": {
-  "total": 650,
+  "total": 657,
   "cache_hits": 0,
   "llm_tagged": 0,
-  "fallback": 650,
+  "fallback": 657,
   "batch_retries": 0,
   "llm_status": "no API key (set ANTHROPIC_API_KEY or GEMINI_API_KEY)",
   "model": null,
-  "senior_title_dropped": 968,
+  "senior_title_dropped": 976,
   "placeholder_dropped": 1
  },
- "entry_level": 650,
- "intern_or_fresher": 88,
- "published": 650,
+ "entry_level": 657,
+ "intern_or_fresher": 95,
+ "published": 657,
  "carried_over": 0,
  "failing_sources": {},
  "guard": null

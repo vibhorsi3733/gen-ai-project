@@ -624,6 +624,13 @@
  },
  {
   "reason": "key",
+  "title": "Data Scientist",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Data Scientist"
+ },
+ {
+  "reason": "key",
   "title": "Lead Data Scientist",
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
@@ -635,6 +642,27 @@
   "company": "NielsenIQ",
   "source": "SmartRecruiters",
   "dup_of": "Product Manager"
+ },
+ {
+  "reason": "key",
+  "title": "Revenue Associate",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Revenue Associate"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Data Scientist",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Data Scientist"
+ },
+ {
+  "reason": "key",
+  "title": "Senior Research Executive",
+  "company": "NielsenIQ",
+  "source": "SmartRecruiters",
+  "dup_of": "Senior Research Executive"
  },
  {
   "reason": "key",
@@ -1125,6 +1153,13 @@
   "company": "Swiggy",
   "source": "SmartRecruiters",
   "dup_of": "Captain 2"
+ },
+ {
+  "reason": "key",
+  "title": "Captain 2 Trip Assist",
+  "company": "Swiggy",
+  "source": "SmartRecruiters",
+  "dup_of": "Captain 2 - Trip Assist"
  },
  {
   "reason": "key",
