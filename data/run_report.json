@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T07:24:25.294744+00:00",
+ "at": "2027-01-02T06:53:45.008411+00:00",
  "sources": {
   "greenhouse:databricks": {
    "ok": true,
@@ -28,7 +28,7 @@
   },
   "greenhouse:stripe": {
    "ok": true,
-   "total": 717,
+   "total": 716,
    "india": 44
   },
   "greenhouse:inmobi": {
@@ -38,7 +38,7 @@
   },
   "greenhouse:gitlab": {
    "ok": true,
-   "total": 242,
+   "total": 240,
    "india": 18
   },
   "greenhouse:sigmoid": {
@@ -118,8 +118,8 @@
   },
   "smartrecruiters:Swiggy": {
    "ok": true,
-   "total": 121,
-   "india": 121
+   "total": 122,
+   "india": 122
   },
   "smartrecruiters:BoschGroup": {
    "ok": true,
@@ -181,7 +181,7 @@
   "batch_retries": 0,
   "llm_status": "no API key (set ANTHROPIC_API_KEY or GEMINI_API_KEY)",
   "model": null,
-  "senior_title_dropped": 976,
+  "senior_title_dropped": 977,
   "placeholder_dropped": 1
  },
  "entry_level": 657,
